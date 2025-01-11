@@ -1,2 +1,1 @@
-export { Sidebar } from './sidebar';
-export { TopBar } from './header';
+export { Header } from './header';

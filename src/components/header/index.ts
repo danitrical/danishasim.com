@@ -1,1 +1,1 @@
-export { TopBar } from './header';
+export { Header } from './header';
