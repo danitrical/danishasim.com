@@ -1,15 +1,14 @@
 import React from 'react';
 import './App.css';
-import { Header } from './components';
-import { Box } from '@mui/material';
-import { ProfileCard } from './components/main';
+import { LandingPage } from './components/home/landing-page';
+import { ThemeProvider } from '@mui/material/styles';
+import theme from './theme';
 
 function App() {
   return (
-    <Box className='m-12 bg-[#222222] rounded-lg'>
-      <Header />
-      <ProfileCard />
-    </Box>
+    <ThemeProvider theme={theme}>
+      <LandingPage />
+    </ThemeProvider>
     );
 }
 
