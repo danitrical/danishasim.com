@@ -1,9 +1,9 @@
-name: Deploy React App to cPanel
+name: Deploy Next.js App to cPanel
 
 on:
   push:
     branches:
-      - main
+      - v2  # or your deployment branch
 
 jobs:
   deploy:
@@ -14,25 +14,27 @@ jobs:
     - name: Checkout Code
       uses: actions/checkout@v3
 
-    # Step 2: Install Node.js and dependencies
+    # Step 2: Install Node.js
     - name: Set up Node.js
-      uses: actions/setup-node@v3
+      uses: actions/setup-node@v4
       with:
-        node-version: 18
+        node-version: 20
 
+    # Step 3: Install dependencies
     - name: Install Dependencies
-      run: yarn
+      run: yarn install --frozen-lockfile
 
-    # Step 3: Build the React app
-    - name: Build React App
-      run: yarn build
+    # Step 4: Build and export the Next.js app
+    - name: Build and Export Next.js App
+      run: |
+        yarn build
 
-    # Step 4: Deploy via FTP
+    # Step 5: Deploy via FTP to cPanel
     - name: Deploy to cPanel via FTP
       uses: SamKirkland/FTP-Deploy-Action@v4.3.5
       with:
         server: ${{ secrets.FTP_SERVER }}
         username: ${{ secrets.FTP_USERNAME }}
         password: ${{ secrets.FTP_PASSWORD }}
-        local-dir: build/
-        server-dir: /
+        local-dir: out/ 
+        server-dir: /     

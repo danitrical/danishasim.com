@@ -1,0 +1,22 @@
+import { cn } from "@/lib/utils";
+
+interface GlassCardProps {
+  children: React.ReactNode;
+  className?: string;
+}
+
+export default function GlassCard({
+  children,
+  className,
+}: GlassCardProps) {
+  return (
+    <div
+      className={cn(
+        "glass glass-hover rounded-2xl p-3",
+        className
+      )}
+    >
+      {children}
+    </div>
+  );
+}
