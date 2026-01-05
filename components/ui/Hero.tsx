@@ -3,6 +3,8 @@ import GlassCard from "@/components/ui/GlassCard";
 import Heading from "@/components/ui/Heading";
 import SocialLinks from "@/components/ui/SocialLinks";
 import ExperienceEducation from "../section/ExperienceEducation";
+import ProjectsSlider from "../section/ProjectsSlider";
+import GreetingRotator from "./GreetingRotator";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -24,7 +26,8 @@ export default function Hero() {
     <>
       <section className="min-h-screen flex items-center">
         <Container className="mt-8">
-          <GlassCard className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
+          <Container className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
+            <GreetingRotator className="mb-4" />
             <Heading size="h1">
               Danish Asim
             </Heading>
@@ -32,8 +35,9 @@ export default function Hero() {
               Software Engineer • AI • Cloud • Future Millionaire
             </p>
             {renderSocialLinks()}
-          </GlassCard>
+          </Container>
           <ExperienceEducation />
+          {/* <ProjectsSlider /> */}
         </Container>
       </section>
     </>
