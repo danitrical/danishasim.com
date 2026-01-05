@@ -22,8 +22,8 @@ const renderSocialLinks = () => {
 export default function Hero() {
   return (
     <>
-      <section className="min-h-screen flex items-center my-8">
-        <Container>
+      <section className="min-h-screen flex items-center">
+        <Container className="mt-8">
           <GlassCard className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
             <Heading size="h1">
               Danish Asim

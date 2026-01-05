@@ -74,12 +74,13 @@ const education = [
 
 export default function ExperienceEducation() {
   return (
-    <section className="py-16 sm:py-20 lg:py-28">
+    <section className="py-16 sm:py-20 lg:py-10">
       <Container>
         <Heading size="h2" className="text-white mb-8">
           Experience
         </Heading>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1  gap-6">
+
           {experiences.map((exp, idx) => (
             <TimelineCard key={idx} {...exp} />
           ))}
