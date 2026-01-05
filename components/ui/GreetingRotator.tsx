@@ -9,9 +9,8 @@ const greetings = [
   "Bonjour 👋",        // French
   "Hallo 👋",          // German
   "Ciao 👋",           // Italian
-  "안녕하세요 👋",        // Korean
   "你好 👋",            // Chinese
-  "السلام عليكم 👋",     // Arabic
+  "اسلام عليكم 👋",     // Arabic
 ];
 
 interface TypingGreetingProps {

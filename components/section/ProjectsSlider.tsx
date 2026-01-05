@@ -4,23 +4,47 @@ import CustomSlider from "@/components/ui/CustomSlider";
 import GlassCard from "@/components/ui/GlassCard";
 import { GlassCardConfigured } from "../ui/ProjectSliderItem";
 import { text } from "stream/consumers";
+import { DeviceType } from "../ui/DeviceMockup";
+import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
 
 
-const projectSlides = [
+const projectSlides: {type: DeviceType, image: string, title: string, desc?: string, link: {link: string, text: PROJECT_LINK_TYPE}[]}[] = [
     {
-      image: "/projects/makro.png",
-      title: "Makro Pro - Web App",
-      desc: "Worked on supporting product service",
-      link: [{link: "https://makro.pro", text: "Visit Site"}],
+      type: DeviceType.WEB,
+      image: "/company/makro.png",
+      title: "Makro Pro - 🖥️",
+      desc: "A B2C E-commerce web platform 🇹🇭",
+      link: [{link: "https://makro.pro", text: PROJECT_LINK_TYPE.WEB}],
     },
     {
-      image: "/projects/makro.png",
-      title: "Makro Pro - Mobile App",
-      desc: "Optimised the performance on low end devices",
-      link: [{link: "https://play.google.com/store/apps/details?id=com.makromangoapp.production&hl=en_US", text: "Android"}, {link: "https://apps.apple.com/us/app/makro-pro/id1570380497", text: "iOS"}],
-    }
+      type: DeviceType.WEB,
+      image: "/company/makro.png",
+      title: "Makro Pro - 📱",
+      desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
+      link: [{link: "https://play.google.com/store/apps/details?id=com.makromangoapp.production&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID }, {link: "https://apps.apple.com/us/app/makro-pro/id1570380497", text: PROJECT_LINK_TYPE.IOS }],
+    },
+    {
+      type: DeviceType.WEB,
+      image: "/projects/retailo-go.webp",
+      title: "Retailo Go - 📱",
+      desc: "Warehouse Agents App for tasks management",
+      link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailogo&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}],
+    },
+    {
+      type: DeviceType.WEB,
+      image: "/company/retailo-new.png",
+      title: "Retailo - 📱",
+      desc: "A B2B Retail E-commerce Platform",
+      link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailerapp&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}, {link: "https://apps.apple.com/in/app/retailo-b2b-retailer-app/id1607963433", text: PROJECT_LINK_TYPE.IOS}],
+    },
+    {
+      type: DeviceType.WEB,
+      image: "/projects/ykh.png",
+      title: "Yadgar Kebab House - 🖥️",
+      desc: "Restaurant E-commerce Platform",
+      link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
+    },
   ];
-
 export default function ProjectsSlider() {
   return (
     <section className="py-16 sm:py-20 lg:py-28">
@@ -29,7 +53,7 @@ export default function ProjectsSlider() {
           Projects
         </Heading>
 
-        <CustomSlider slides={projectSlides.map((slide, index) => <GlassCardConfigured key={index} image={slide.image} title={slide.title} desc={slide.desc} link={slide.link} />)} />
+        <CustomSlider slides={projectSlides.map((slide, index) => <GlassCardConfigured key={index} image={slide.image} title={slide.title} desc={slide.desc} link={slide.link} type={slide.type} />)} />
       </Container>
     </section>
   );

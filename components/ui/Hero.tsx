@@ -5,6 +5,7 @@ import SocialLinks from "@/components/ui/SocialLinks";
 import ExperienceEducation from "../section/ExperienceEducation";
 import ProjectsSlider from "../section/ProjectsSlider";
 import GreetingRotator from "./GreetingRotator";
+import SkillsSection from "../section/SkillsSection";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -37,7 +38,8 @@ export default function Hero() {
             {renderSocialLinks()}
           </Container>
           <ExperienceEducation />
-          {/* <ProjectsSlider /> */}
+          <SkillsSection />
+          <ProjectsSlider />
         </Container>
       </section>
     </>
