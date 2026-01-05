@@ -2,6 +2,7 @@ import Container from "@/components/layout/Container";
 import GlassCard from "@/components/ui/GlassCard";
 import Heading from "@/components/ui/Heading";
 import SocialLinks from "@/components/ui/SocialLinks";
+import ExperienceEducation from "../section/ExperienceEducation";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -21,7 +22,7 @@ const renderSocialLinks = () => {
 export default function Hero() {
   return (
     <>
-      <section className="min-h-screen flex items-center">
+      <section className="min-h-screen flex items-center my-8">
         <Container>
           <GlassCard className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
             <Heading size="h1">
@@ -32,6 +33,7 @@ export default function Hero() {
             </p>
             {renderSocialLinks()}
           </GlassCard>
+          <ExperienceEducation />
         </Container>
       </section>
     </>
