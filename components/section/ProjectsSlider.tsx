@@ -47,7 +47,7 @@ const projectSlides: {type: DeviceType, image: string, title: string, desc?: str
   ];
 export default function ProjectsSlider() {
   return (
-    <section className="py-16 sm:py-20 lg:py-28">
+    <section className="py-8">
       <Container>
         <Heading size="h2" className="text-white mb-8">
           Projects
