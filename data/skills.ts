@@ -14,9 +14,10 @@ export const skills = [
       { name: "CSS", icon: "/icons/css.svg" },
       { name: "Angular", icon: "/icons/angular.svg" },
       { name: "React", icon: "/icons/react.svg" },
-      { name: "React Native", icon: "/icons/react.svg" },
+      { name: "Redux", icon: "/icons/redux.svg" },
       { name: "Next.js", icon: "/icons/nextjs.svg" },
       { name: "Tailwind CSS", icon: "/icons/tailwind.svg" },
+      { name: "React Native", icon: "/icons/react.svg" },
     ],
   },
   {
@@ -26,12 +27,14 @@ export const skills = [
       { name: "NestJS", icon: "/icons/nestjs.svg" },
       { name: "Django", icon: "/icons/django.png" },
       { name: "FastAPI", icon: "/icons/fastapi.svg" },
+      { name: "Kafka", icon: "/icons/kafka.svg" },
     ],
   },
   {
     category: "Databases",
     items: [
       { name: "PostgreSQL", icon: "/icons/postgresql.svg" },
+      { name: "Oracle", icon: "/icons/oracle.webp" },
       { name: "MySQL", icon: "/icons/mysql.svg" },
       { name: "MongoDB", icon: "/icons/mongodb.svg" },
       { name: "ChromaDB", icon: "/icons/chroma.webp" },
@@ -49,6 +52,15 @@ export const skills = [
     ],
   },
   {
+    category: "Monitoring",
+    items: [
+      { name: "Datadog", icon: "/icons/datadog.png" },
+      { name: "New Relic", icon: "/icons/newrelic.svg" },
+      { name: "PagerDuty", icon: "/icons/pagerduty.webp" },
+      { name: "Graphana", icon: "/icons/graphana.svg" },
+    ],
+  },
+  {
     category: "Version Control",
     items: [
       { name: "Github", icon: "/icons/github.svg" },
@@ -56,6 +68,15 @@ export const skills = [
       { name: "CI/CD", icon: "/icons/cicd.svg" },
     ],
   },
+  {
+    category: "Others",
+    items: [
+      { name: "Linux", icon: "/icons/linux.svg" },
+      { name: "Matlab", icon: "/icons/matlab.svg" },
+      { name: "Metabase", icon: "/icons/metabase.svg" },
+    ],
+  },
+  
   // {
   //   category: "Security",
   //   items: [
@@ -75,11 +96,13 @@ export const skills = [
     category: "Machine Learning",
     items: [
       { name: "NumPy", icon: "/icons/numpy.svg" },
+      { name: "Pandas", icon: "/icons/pandas.svg" },
       { name: "PyTorch", icon: "/icons/pytorch.svg" },
-      { name: "Matplotlib", icon: "/icons/matplotlib.svg" },
       { name: "OpenAI", icon: "/icons/openai.png" },
       { name: "RAG", icon: "/icons/rag.svg" },
       { name: "Gemini", icon: "/icons/gemeni.svg" },
+      { name: "LangChain", icon: "/icons/langchain.svg" },
+      { name: "Matplotlib", icon: "/icons/matplotlib.svg" },
     ],
   },
 ];

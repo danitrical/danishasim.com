@@ -6,6 +6,9 @@ import ExperienceEducation from "../section/ExperienceEducation";
 import ProjectsSlider from "../section/ProjectsSlider";
 import GreetingRotator from "./GreetingRotator";
 import SkillsSection from "../section/SkillsSection";
+import HireMeButton from "./HireMeButton";
+import DownloadResumeButton from "./DownloadResume";
+import Footer from "./Footer";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -16,7 +19,7 @@ const social = [
   { name: "Snapchat", url: "https://snapchat.com/add/danitrical", icon: "/icons/snapchat.svg" },
 ];
 
-const renderSocialLinks = () => {
+export const renderSocialLinks = () => {
   return <section>
     <SocialLinks links={social} className="my-6 justify-center" />
   </section>;
@@ -33,13 +36,16 @@ export default function Hero() {
               Danish Asim
             </Heading>
             <p className="mt-4 text-gray-400 text-sm sm:text-base md:text-lg lg:text-xl wrap-break-words">
-              Software Engineer • AI • Cloud • Future Millionaire
+              Machine Learning - Software Engineer - DevOps - Future Millionaire
             </p>
             {renderSocialLinks()}
+            <HireMeButton />
+            <DownloadResumeButton className="mx-2" />
           </Container>
           <ExperienceEducation />
           <SkillsSection />
           <ProjectsSlider />
+          <Footer />
         </Container>
       </section>
     </>
