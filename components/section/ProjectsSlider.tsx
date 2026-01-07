@@ -11,14 +11,14 @@ import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
 const projectSlides: {type: DeviceType, image: string, title: string, desc?: string, link: {link: string, text: PROJECT_LINK_TYPE}[]}[] = [
     {
       type: DeviceType.WEB,
-      image: "/company/makro.png",
+      image: "/projects/makro-web-app-1.webp",
       title: "Makro Pro - 🖥️",
       desc: "A B2C E-commerce web platform 🇹🇭",
       link: [{link: "https://makro.pro", text: PROJECT_LINK_TYPE.WEB}],
     },
     {
       type: DeviceType.WEB,
-      image: "/company/makro.png",
+      image: "/projects/makro-app-transparent-nl.webp",
       title: "Makro Pro - 📱",
       desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
       link: [{link: "https://play.google.com/store/apps/details?id=com.makromangoapp.production&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID }, {link: "https://apps.apple.com/us/app/makro-pro/id1570380497", text: PROJECT_LINK_TYPE.IOS }],
@@ -27,7 +27,7 @@ const projectSlides: {type: DeviceType, image: string, title: string, desc?: str
       type: DeviceType.WEB,
       image: "/projects/retailo-go.webp",
       title: "Retailo Go - 📱",
-      desc: "Warehouse Agents App for tasks management",
+      desc: "Warehouse Agents Operations App",
       link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailogo&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}],
     },
     {
@@ -39,7 +39,7 @@ const projectSlides: {type: DeviceType, image: string, title: string, desc?: str
     },
     {
       type: DeviceType.WEB,
-      image: "/projects/ykh.png",
+      image: "/projects/yadgar.webp",
       title: "Yadgar Kebab House - 🖥️",
       desc: "Restaurant E-commerce Platform",
       link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
