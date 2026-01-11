@@ -7,7 +7,7 @@ type DownloadResumeButtonProps = {
 };
 
 export default function DownloadResumeButton({
-  href = "/resume/Danish_Asim_Resume.pdf",
+  href = "/resume/muhammad-danish-asim-resume.pdf",
   label = "Resume",
   className = "",
 }: DownloadResumeButtonProps) {
