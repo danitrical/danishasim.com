@@ -9,6 +9,7 @@ import HireMeButton from "./HireMeButton";
 import DownloadResumeButton from "./DownloadResume";
 import Footer from "./Footer";
 import Certifications from "../section/CertificationsSection";
+import Image from "next/image";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -32,6 +33,13 @@ export default function Hero() {
         <Container className="mt-8">
           <Container className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
             <GreetingRotator className="mb-4" />
+            <Image
+              src="/danish-1.webp"
+              alt="Danish Asim"
+              width={300}
+              height={300}
+              className="mx-auto shadow-lg rounded-b-3xl"
+            />
             <Heading size="h1">
               Danish Asim
             </Heading>
