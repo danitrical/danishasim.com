@@ -1,5 +1,4 @@
 import Container from "@/components/layout/Container";
-import GlassCard from "@/components/ui/GlassCard";
 import Heading from "@/components/ui/Heading";
 import SocialLinks from "@/components/ui/SocialLinks";
 import ExperienceEducation from "../section/ExperienceEducation";
@@ -9,6 +8,7 @@ import SkillsSection from "../section/SkillsSection";
 import HireMeButton from "./HireMeButton";
 import DownloadResumeButton from "./DownloadResume";
 import Footer from "./Footer";
+import Certifications from "../section/CertificationsSection";
 
 const social = [
   { name: "GitHub", url: "https://github.com/danitrical", icon: "/icons/github.svg" },
@@ -45,6 +45,7 @@ export default function Hero() {
           <ExperienceEducation />
           <SkillsSection />
           <ProjectsSlider />
+          <Certifications />
           <Footer />
         </Container>
       </section>
