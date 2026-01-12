@@ -1,4 +1,6 @@
+import { trackSocialClick } from "@/lib/ga";
 import GlassCard from "./GlassCard";
+import Image from "next/image";
 
 interface SocialLink {
   name: string;
@@ -21,6 +23,7 @@ export default function SocialLinks({ links, className }: SocialLinksProps) {
           target="_blank"
           rel="noopener noreferrer"
           className="transition-transform transform hover:scale-110"
+          onClick={() => trackSocialClick(link.name)}
         >
           <GlassCard
             className="
@@ -30,9 +33,11 @@ export default function SocialLinks({ links, className }: SocialLinksProps) {
               rounded-full
             "
           >
-            <img
+            <Image
               src={link.icon}
               alt={link.name}
+              width={6}
+              height={6}
               className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 lg:w-9 lg:h-9 object-contain dark:invert"
             />
           </GlassCard>

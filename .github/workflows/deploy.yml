@@ -26,6 +26,9 @@ jobs:
 
     # Step 4: Build and export the Next.js app
     - name: Build and Export Next.js App
+      env:
+          NEXT_PUBLIC_GA_ID: ${{ secrets.NEXT_PUBLIC_GA_ID }}
+          NODE_ENV: ${{ secrets.NODE_ENV }}
       run: |
         yarn build
 

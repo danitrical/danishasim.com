@@ -1,3 +1,5 @@
+'use client';
+import { trackResumeDownload } from "@/lib/ga";
 import Image from "next/image";
 
 type DownloadResumeButtonProps = {
@@ -32,6 +34,7 @@ export default function DownloadResumeButton({
         ${className}
       `}
       aria-label="Download Resume"
+      onClick={trackResumeDownload}
     >
       <Image src='icons/download.svg' alt="hire-me" width={18} height={18} />
       <span>{label}</span>

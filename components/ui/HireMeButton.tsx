@@ -1,3 +1,6 @@
+'use client';
+
+import { trackEmailClick } from "@/lib/ga";
 import Image from "next/image";
 
 type HireMeButtonProps = {
@@ -31,6 +34,7 @@ export default function HireMeButton({
         ${className}
       `}
       aria-label="Hire Me"
+      onClick={trackEmailClick}
     >
       <Image src='icons/mail.svg' alt="hire-me" width={18} height={18} />
       <span>{label}</span>
