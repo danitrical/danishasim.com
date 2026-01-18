@@ -1,5 +1,5 @@
 import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
-import { ProjectItem } from "next/dist/compiled/@next/font";
+import { ProjectItem } from "@/types/types";
 
 export const Projects: ProjectItem[] = [
     {

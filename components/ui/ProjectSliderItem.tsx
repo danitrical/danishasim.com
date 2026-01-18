@@ -3,9 +3,9 @@
 import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
 import GlassCard from "./GlassCard";
 import Heading from "./Heading";
-import { ProjectItem } from "next/dist/compiled/@next/font";
 import Text from "./Text";
 import Image from "next/image";
+import { ProjectItem } from "@/types/types";
 
 const LINK_IMAGE = {
   WEB: 'icons/web.png',
