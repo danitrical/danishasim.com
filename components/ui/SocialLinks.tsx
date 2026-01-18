@@ -1,7 +1,7 @@
 import { trackSocialClick } from "@/lib/ga";
 import GlassCard from "./GlassCard";
 import Image from "next/image";
-
+import { social } from "@/data/social";
 interface SocialLink {
   name: string;
   url: string;
@@ -9,11 +9,11 @@ interface SocialLink {
 }
 
 interface SocialLinksProps {
-  links: SocialLink[];
+  links?: SocialLink[];
   className?: string;
 }
 
-export default function SocialLinks({ links, className }: SocialLinksProps) {
+export default function SocialLinks({ links = social, className }: SocialLinksProps) {
   return (
     <div className={`flex flex-wrap justify-center gap-3 sm:gap-4 md:gap-6 ${className}`}>
       {links.map((link) => (

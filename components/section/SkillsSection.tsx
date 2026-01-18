@@ -2,12 +2,13 @@ import Container from "@/components/layout/Container";
 import Heading from "@/components/ui/Heading";
 import SkillPill from "@/components/ui/SkillPill";
 import { skills } from "@/data/skills";
+import { widget_gap } from "@/data/style-config";
 
 export default function SkillsSection() {
   return (
-    <section className="py-8">
-      <Container>
-        <Heading size="h2" className="text-white mb-10">
+    <section id="skills">
+      <Container className={`flex flex-col  ${widget_gap}`}>
+        <Heading size="h2" className="text-white">
           Skills
         </Heading>
 

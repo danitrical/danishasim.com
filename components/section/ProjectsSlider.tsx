@@ -1,59 +1,72 @@
 import Container from "@/components/layout/Container";
 import Heading from "@/components/ui/Heading";
-import CustomSlider from "@/components/ui/CustomSlider";
-import GlassCard from "@/components/ui/GlassCard";
 import { GlassCardConfigured } from "../ui/ProjectSliderItem";
-import { text } from "stream/consumers";
-import { DeviceType } from "../ui/DeviceMockup";
-import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
+import { Projects } from "@/data/projects";
+import Link from "next/link";
 
+interface ProjectsSectionProps {
+  limit?: number;
+  showMoreButton?: boolean;
+  layout?: "default" | "full";
+  page?: boolean;
+}
 
-const projectSlides: {type: DeviceType, image: string, title: string, desc?: string, link: {link: string, text: PROJECT_LINK_TYPE}[]}[] = [
-    {
-      type: DeviceType.WEB,
-      image: "/projects/makro-web-app-1.webp",
-      title: "Makro Pro - 🖥️",
-      desc: "A B2C E-commerce web platform 🇹🇭",
-      link: [{link: "https://makro.pro", text: PROJECT_LINK_TYPE.WEB}],
-    },
-    {
-      type: DeviceType.WEB,
-      image: "/projects/makro-app-transparent-nl.webp",
-      title: "Makro Pro - 📱",
-      desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
-      link: [{link: "https://play.google.com/store/apps/details?id=com.makromangoapp.production&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID }, {link: "https://apps.apple.com/us/app/makro-pro/id1570380497", text: PROJECT_LINK_TYPE.IOS }],
-    },
-    {
-      type: DeviceType.WEB,
-      image: "/projects/retailo-go.webp",
-      title: "Retailo Go - 📱",
-      desc: "Warehouse Agents Operations App",
-      link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailogo&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}],
-    },
-    {
-      type: DeviceType.WEB,
-      image: "/company/retailo-new.png",
-      title: "Retailo - 📱",
-      desc: "A B2B Retail E-commerce Platform",
-      link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailerapp&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}, {link: "https://apps.apple.com/in/app/retailo-b2b-retailer-app/id1607963433", text: PROJECT_LINK_TYPE.IOS}],
-    },
-    {
-      type: DeviceType.WEB,
-      image: "/projects/yadgar.webp",
-      title: "Yadgar Kebab House - 🖥️",
-      desc: "Restaurant E-commerce Platform",
-      link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
-    },
-  ];
-export default function ProjectsSlider() {
+export default function ProjectsSection({
+  limit,
+  showMoreButton = true,
+  layout = "default",
+  page = false,
+}: ProjectsSectionProps) {
+  const visibleProjects = typeof limit === "number" ? Projects.slice(0, limit) : Projects;
+  const shouldShowMore =
+    showMoreButton && typeof limit === "number" && Projects.length > limit;
+  const gridClasses =
+    layout === "full"
+      ? "grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3"
+      : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3";
   return (
-    <section className="py-8">
+    <section>
       <Container>
-        <Heading size="h2" className="text-white mb-8">
+        {
+          !page ? 
+          <Heading size="h2" className="text-white mb-5">
           Projects
-        </Heading>
+        </Heading> : null
+        }
+        <div className={gridClasses}>
+          {visibleProjects.map((slide, index) => (
+            <GlassCardConfigured
+              key={index}
+              image={slide.image}
+              title={slide.title}
+              desc={slide.desc}
+              link={slide.link}
+              bullets={slide.bullets}
+            />
+          ))}
+        </div>
 
-        <CustomSlider slides={projectSlides.map((slide, index) => <GlassCardConfigured key={index} image={slide.image} title={slide.title} desc={slide.desc} link={slide.link} type={slide.type} />)} />
+        {shouldShowMore ? (
+          <div className="mt-8 flex justify-center">
+            <Link
+              href="/projects"
+              className="
+                inline-flex items-center gap-2
+                px-5 py-3
+                rounded-full
+                bg-white/15 backdrop-blur-lg
+                border border-white/20
+                text-white font-medium
+                shadow-lg
+                hover:bg-white/25
+                hover:shadow-[0_0_30px_rgba(255,255,255,0.25)]
+                transition-all duration-300
+              "
+            >
+              More Projects
+            </Link>
+          </div>
+        ) : null}
       </Container>
     </section>
   );

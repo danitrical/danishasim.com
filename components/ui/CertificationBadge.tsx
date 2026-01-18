@@ -1,6 +1,5 @@
 import Image from "next/image";
 
-// components/ui/CertificationBadge.tsx
 type CertificationBadgeProps = {
   image: string;
   title: string;

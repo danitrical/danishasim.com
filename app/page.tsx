@@ -1,4 +1,3 @@
-// import Image from "next/image";
 'use client';
 import Hero from "@/components/ui/Hero";
 import { trackHomePageView } from "@/lib/ga";

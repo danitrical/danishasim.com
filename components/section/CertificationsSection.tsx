@@ -1,8 +1,8 @@
-// components/sections/Certifications.tsx
 import Container from "@/components/layout/Container";
 import Heading from "@/components/ui/Heading";
 import Marquee from "@/components/ui/Marquee";
 import CertificationBadge from "@/components/ui/CertificationBadge";
+import { widget_gap } from "@/data/style-config";
 
 const badges = [
   {
@@ -43,9 +43,9 @@ const certifications = [
 
 export default function Certifications() {
   return (
-    <section className="py-16 sm:py-20">
-      <Container>
-        <Heading size="h2" className="text-white mb-8">
+    <section>
+      <Container className={`flex flex-col  ${widget_gap}`}>
+        <Heading size="h2" className="text-white">
           Certifications
         </Heading>
 

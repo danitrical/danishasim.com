@@ -1,6 +1,7 @@
 import Container from "@/components/layout/Container";
 import TimelineCard from "@/components/ui/TimelineCard";
 import Heading from "@/components/ui/Heading";
+import { widget_gap } from "@/data/style-config";
 
 const experiences = [
   {
@@ -74,19 +75,19 @@ const education = [
 
 export default function ExperienceEducation() {
   return (
-    <section className="py-16 sm:py-20 lg:py-10">
-      <Container>
-        <Heading size="h2" className="text-white my-8">
+    <section id="experience">
+      <Container className={`flex flex-col  ${widget_gap}`}>
+        <Heading size="h2" className="text-white">
           Experience
         </Heading>
-        <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1  gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
 
           {experiences.map((exp, idx) => (
             <TimelineCard key={idx} {...exp} />
           ))}
         </div>
 
-        <Heading size="h2" className="text-white mt-12 my-8">
+        <Heading size="h2" className="text-white">
           Education
         </Heading>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

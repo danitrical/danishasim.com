@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
-import { Google_Sans, Google_Sans_Code } from "next/font/google";
+import { Google_Sans } from "next/font/google";
 import "./globals.css";
 import BackgroundGlow from "@/components/ui/BackgroundGlow";
 import FloatingHireMe from "@/components/ui/FloatingHireMe";
+import Footer from "@/components/ui/Footer";
+import Header from "@/components/ui/Header";
 import Script from "next/script";
 
 const googleSans = Google_Sans({
@@ -39,7 +41,9 @@ export default function RootLayout({
       </head>
       <body className={`${googleSans.className} antialiased`}>
         <BackgroundGlow />
+        <Header />
         {children}
+        <Footer />
         <FloatingHireMe />
       </body>
     </html>

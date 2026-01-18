@@ -1,6 +1,7 @@
-// components/ui/FloatingHireMe.tsx
 import HireMeButton from "@/components/ui/HireMeButton";
 import DownloadResumeButton from "./DownloadResume";
+import WhatsAppButton from "./WhatsappButton";
+import { phone } from "@/data/personal";
 
 export default function FloatingHireMe() {
   return (
@@ -21,6 +22,7 @@ export default function FloatingHireMe() {
           animate-[glow_3s_ease-in-out_infinite] mx-2
         "
         />
+        <WhatsAppButton phone={phone}/>
     </div>
   );
 }

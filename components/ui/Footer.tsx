@@ -1,12 +1,12 @@
-// components/layout/Footer.tsx
+'use client'
 import HireMeButton from "@/components/ui/HireMeButton";
 import DownloadResumeButton from "@/components/ui/DownloadResume";
 import Heading from "@/components/ui/Heading";
-import { renderSocialLinks } from "./Hero";
+import SocialLinks from "./SocialLinks";
 
 export default function Footer() {
   return (
-    <footer className="mt-24 border-t border-white/10 rounded-4xl">
+    <footer className="border-t border-white/10 rounded-4xl mt-10">
       <div
         className="
           max-w-7xl mx-auto
@@ -29,7 +29,7 @@ export default function Footer() {
             <HireMeButton />
             <DownloadResumeButton />
           </div>
-          {renderSocialLinks()}
+          <SocialLinks />
         </div>
 
         {/* Bottom */}
