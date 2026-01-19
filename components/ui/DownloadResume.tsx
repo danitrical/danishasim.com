@@ -19,7 +19,8 @@ export default function DownloadResumeButton({
       download
       className={`
         inline-flex items-center gap-2
-        px-5 py-3
+        w-12 h-12 justify-center px-0
+        sm:w-auto sm:h-auto sm:justify-start sm:px-5 sm:py-3
         rounded-full
 
         bg-cyan-400/15 backdrop-blur-lg
@@ -37,7 +38,7 @@ export default function DownloadResumeButton({
       onClick={trackResumeDownload}
     >
       <Image src='icons/download.svg' alt="hire-me" width={18} height={18} />
-      <span>{label}</span>
+      <span className="hidden sm:inline">{label}</span>
     </a>
   );
 }

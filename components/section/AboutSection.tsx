@@ -12,12 +12,12 @@ export default function AboutSection() {
             About Me
           </Heading>
 
-          <Text size="lg" color="default" format="relaxed" className="mb-4">
+          <Text color="default" format="relaxed" className="mb-4">
             Backend-focused Software Engineer building scalable, production-ready
             systems across cloud, data, and AI-driven products.
           </Text>
 
-          <Text size="lg"  format="relaxed" className="mb-4">
+          <Text format="relaxed" className="mb-4">
             I specialize in designing backend systems that scale predictably,
             fail gracefully, and remain observable in production. Most of my work
             lives at the intersection of application logic and cloud
@@ -25,7 +25,7 @@ export default function AboutSection() {
             actually matter.
           </Text>
 
-          <Text size="lg"  format="relaxed" className="mb-4">
+          <Text format="relaxed" className="mb-4">
             I’ve worked across e-commerce, cloud platforms, and data-heavy
             systems, replacing fragile legacy workflows with event-driven
             architectures, clean APIs, and automation-first infrastructure. I
@@ -33,7 +33,7 @@ export default function AboutSection() {
             that evolve without breaking production.
           </Text>
 
-          <Text size="lg" format="relaxed">
+          <Text format="relaxed">
             This portfolio is a living space where I document real projects,
             experiment with modern tooling, and share how I think about building
             software that holds up in the real world.

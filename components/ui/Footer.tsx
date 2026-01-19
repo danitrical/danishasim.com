@@ -16,7 +16,6 @@ export default function Footer() {
       >
         <div className="grid grid-cols-1 md:grid-cols-1 gap-10 items-center">
           
-          {/* Left: Brand */}
           <div className="text-center md:text-center">
             <Heading size="h5" className="text-white">
               Thanks For Your Visit
@@ -24,7 +23,6 @@ export default function Footer() {
             
           </div>
 
-          {/* Center: Actions */}
           <div className="flex flex-wrap justify-center gap-4">
             <HireMeButton />
             <DownloadResumeButton />
@@ -32,8 +30,7 @@ export default function Footer() {
           <SocialLinks />
         </div>
 
-        {/* Bottom */}
-        <div className="mt-10 text-center text-xs text-gray-500">
+        <div className="mt-10 text-center text-md text-gray-500">
           © {new Date().getFullYear()} Danish Asim. All rights reserved.
         </div>
       </div>

@@ -19,7 +19,8 @@ export default function HireMeButton({
       href={`mailto:${email}?subject=Hiring%20Inquiry`}
       className={`
         inline-flex items-center gap-2
-        px-5 py-3
+        w-12 h-12 justify-center px-0
+        sm:w-auto sm:h-auto sm:justify-start sm:px-5 sm:py-3
         rounded-full
 
         bg-white/15 backdrop-blur-lg
@@ -37,7 +38,7 @@ export default function HireMeButton({
       onClick={trackEmailClick}
     >
       <Image src='icons/mail.svg' alt="hire-me" width={18} height={18} />
-      <span>{label}</span>
+      <span className="hidden sm:inline">{label}</span>
     </a>
   );
 }
