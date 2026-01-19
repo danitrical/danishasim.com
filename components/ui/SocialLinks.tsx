@@ -15,7 +15,7 @@ interface SocialLinksProps {
 
 export default function SocialLinks({ links = social, className }: SocialLinksProps) {
   return (
-    <div className={`flex flex-wrap justify-center gap-3 sm:gap-4 md:gap-6 ${className}`}>
+    <div className={`flex flex-wrap justify-center gap-3 sm:gap-2 md:gap-3 ${className}`}>
       {links.map((link) => (
         <a
           key={link.name}

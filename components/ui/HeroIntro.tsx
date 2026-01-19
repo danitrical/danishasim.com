@@ -7,11 +7,12 @@ import DownloadResumeButton from "@/components/ui/DownloadResume";
 import Image from "next/image";
 import { social } from "@/data/social";
 import Text from "@/components/ui/Text";
+import Reveal from "@/components/ui/Reveal";
 
 export default function HeroIntro() {
   return (
-    <Container className="flex flex-col items-center gap-8 md:flex-row md:items-start md:justify-between max-w-full sm:max-w-5xl mx-auto">
-        <div className="order-2 md:order-1 text-center md:text-left">
+    <Container className="flex flex-col items-center gap-2 md:flex-row md:items-start md:justify-between max-w-full sm:max-w-5xl mx-auto">
+      <Reveal className="order-2 md:order-1 w-full text-center md:text-left">
           <GreetingRotator className="mb-4" />
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/90">
             Building reliable systems for real products
@@ -36,19 +37,17 @@ export default function HeroIntro() {
           <section className="mt-6">
             <SocialLinks links={social} className="justify-center md:justify-start" />
           </section>
-        </div>
+      </Reveal>
 
-        <div className="order-1 md:order-2 mx-auto md:mx-0 w-fit">
-          <div>
+      <Reveal className="order-1 md:order-2 mx-auto md:mx-0 w-fit items-center" delay={120}>
             <Image
               src="/danish-1.webp"
               alt="Danish Asim"
-              width={320}
-              height={320}
+              width={375}
+              height={375}
               className="shadow-2xl rounded-4xl"
             />
-          </div>
-        </div>
+        </Reveal>
     </Container>
   );
 }

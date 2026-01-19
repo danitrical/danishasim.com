@@ -3,6 +3,7 @@ import Heading from "@/components/ui/Heading";
 import Marquee from "@/components/ui/Marquee";
 import CertificationBadge from "@/components/ui/CertificationBadge";
 import { widget_gap } from "@/data/style-config";
+import Reveal from "@/components/ui/Reveal";
 
 const badges = [
   {
@@ -45,15 +46,17 @@ export default function Certifications() {
   return (
     <section>
       <Container className={`flex flex-col  ${widget_gap}`}>
-        <Heading size="h2" className="text-white">
-          Certifications
-        </Heading>
+        <Reveal>
+          <Heading size="h2" className="text-white">
+            Certifications
+          </Heading>
 
-        <Marquee>
-          {badges.map((cert, idx) => (
-            <CertificationBadge key={idx} {...cert} />
-          ))}
-        </Marquee>
+          <Marquee>
+            {badges.map((cert, idx) => (
+              <CertificationBadge key={idx} {...cert} />
+            ))}
+          </Marquee>
+        </Reveal>
         {/* <Marquee>
           {certifications.map((cert, idx) => (
             <CertificationBadge key={idx} {...cert} />
