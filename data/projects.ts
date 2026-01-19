@@ -1,0 +1,72 @@
+import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
+import { ProjectItem } from "@/types/types";
+
+export const Projects: ProjectItem[] = [
+    {
+      image: "/projects/code_vuln.png",
+      title: "Code Vulnerability Identification and Mitigation",
+      desc: "Identification & Mitigation of C/C++ Code Vulnerabilities leveraging Gemeni Pro",
+      bullets: [
+        "Built a RAG-based AI system combining Code Property Graphs (CPGs) and LLM reasoning to detect and mitigate security vulnerabilities in C/C++ code.",
+        "Engineered a multi-agent architecture, where specialized agents analyze distinct vulnerability classes and resolve conflicting signals on shared code paths.",
+        "Integrated graph ML (PyTorch, DGL) with vector search (PineconeDB) and Gemini Pro to deliver context-aware, actionable security fixes."
+      ],
+      link: [{link: "https://github.com/danitrical/code-vulnerability-detection-and-mitigation", text: PROJECT_LINK_TYPE.GIT}],
+    },
+    {
+      image: "/projects/makro-web-app-1.webp",
+      title: "Makro Pro - 🖥️",
+      desc: "A B2C E-commerce web platform 🇹🇭",
+      bullets: [
+        "Architected event-driven backend systems using Kafka, NestJS, and GraphQL to replace legacy batch workflows and enable real-time inventory accuracy at scale.",
+        "Designed demand-based ordering and delivery-slot orchestration, automating purchase order generation while reducing unnecessary stock holding.",
+        "Engineered extensible product configuration schemas supporting complex variants and options without breaking existing APIs or impacting latency."
+      ],
+      link: [{link: "https://makro.pro", text: PROJECT_LINK_TYPE.WEB}],
+    },
+    {
+      image: "/projects/abet.png",
+      title: "ABET Accreditation Document Generation System",
+      desc: "AI-driven ABET accreditation automation using RAG and OpenAI.",
+      bullets: [
+        "Built a RAG-based AI system to automate ABET accreditation document generation using LLMs and vector search.",
+  "Mapped student assessment data to ABET outcomes (1–7) through automated reasoning pipelines.",
+  "Reduced faculty workload by replacing manual compliance drafting with scalable AI-driven workflows."
+
+      ],
+      link: [{link: "https://github.com/danitrical/accrediation_backend", text: PROJECT_LINK_TYPE.GIT }],
+    },
+    {
+      image: "/projects/makro-app-transparent-nl.webp",
+      title: "Makro Pro - 📱",
+      desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
+      bullets: [
+        "Improved React Native performance on low-end devices by debugging JS thread contention and optimizing list rendering with FlashList.",
+  "Ensured low-latency mobile API responses through backend coordination and response optimization under unreliable network conditions.",
+  "Maintained backward compatibility across mobile releases by enforcing API versioning and non-breaking schema evolution."
+
+      ],
+      link: [{link: "https://play.google.com/store/apps/details?id=com.makromangoapp.production&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID }, {link: "https://apps.apple.com/us/app/makro-pro/id1570380497", text: PROJECT_LINK_TYPE.IOS }],
+    },
+    {
+        image: "/projects/retailo-go.webp",
+        title: "Retailo Go - 📱",
+        desc: "Warehouse Agents Operations App",
+        bullets: [],
+        link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailogo&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}],
+      },
+      {
+        image: "/company/retailo-new.png",
+        title: "Retailo - 📱",
+        desc: "A B2B Retail E-commerce Platform",
+        bullets: [],
+        link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailerapp&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}, {link: "https://apps.apple.com/in/app/retailo-b2b-retailer-app/id1607963433", text: PROJECT_LINK_TYPE.IOS}],
+      },
+      {
+        image: "/projects/yadgar.webp",
+        title: "Yadgar Kebab House - 🖥️",
+        desc: "Restaurant E-commerce Platform",
+        bullets: [],
+        link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
+      },
+  ];
