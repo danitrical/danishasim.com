@@ -6,7 +6,7 @@ import SocialLinks from "./SocialLinks";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 rounded-4xl mt-10">
+    <footer className="border-t border-white/10 rounded-4xl mt-25">
       <div
         className="
           max-w-7xl mx-auto

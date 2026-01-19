@@ -79,7 +79,7 @@ export default function ExperienceEducation() {
     <section id="experience">
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white">
+          <Heading size="h2" className="text-white mb-5">
             Experience
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
@@ -88,7 +88,7 @@ export default function ExperienceEducation() {
             ))}
           </div>
 
-          <Heading size="h2" className="text-white">
+          <Heading size="h2" className="text-white my-5">
             Education
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

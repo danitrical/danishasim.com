@@ -47,7 +47,7 @@ export default function Certifications() {
     <section>
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white">
+          <Heading size="h2" className="text-white mb-5">
             Certifications
           </Heading>
 
@@ -57,12 +57,6 @@ export default function Certifications() {
             ))}
           </Marquee>
         </Reveal>
-        {/* <Marquee>
-          {certifications.map((cert, idx) => (
-            <CertificationBadge key={idx} {...cert} />
-          ))}
-        </Marquee> */}
-        
       </Container>
     </section>
   );
