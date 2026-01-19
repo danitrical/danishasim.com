@@ -3,7 +3,7 @@ name: Deploy Next.js App to cPanel
 on:
   push:
     branches:
-      - v2  # or your deployment branch
+      - main  # or your deployment branch
 
 jobs:
   deploy:
