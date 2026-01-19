@@ -11,6 +11,8 @@ const greetings = [
   "Ciao 👋",           // Italian
   "你好 👋",            // Chinese
   "اسلام عليكم 👋",     // Arabic
+  "สวัสดี 👋", // Thai
+  "안녕하세요 👋" // Korean
 ];
 
 interface TypingGreetingProps {
@@ -58,13 +60,13 @@ export default function TypingGreeting({
   return (
     <div
       className={cn(
-        "inline-flex items-center text-white font-medium",
+        "text-white font-medium",
         "text-lg sm:text-xl md:text-2xl",
         className
       )}
     >
       <span>{text}</span>
-      <span className="ml-1 w-[2px] h-[1.3em] bg-white animate-blink" />
+      <span className="ml-1 w-0.5 h-[1.3em] bg-white animate-blink" />
     </div>
   );
 }

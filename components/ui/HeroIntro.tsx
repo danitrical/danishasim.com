@@ -6,29 +6,49 @@ import HireMeButton from "@/components/ui/HireMeButton";
 import DownloadResumeButton from "@/components/ui/DownloadResume";
 import Image from "next/image";
 import { social } from "@/data/social";
-
-
+import Text from "@/components/ui/Text";
 
 export default function HeroIntro() {
   return (
-    <Container className="text-center max-w-full sm:max-w-3xl md:max-w-4xl lg:max-w-5xl mx-auto">
-      <GreetingRotator className="mb-4" />
-      <Image
-        src="/danish-1.webp"
-        alt="Danish Asim"
-        width={300}
-        height={300}
-        className="mx-auto shadow-lg rounded-b-3xl"
-      />
-      <Heading size="h1">Danish Asim</Heading>
-      <p className="mt-4 text-gray-400 text-sm sm:text-base md:text-lg lg:text-xl wrap-break-words">
-        Machine Learning - Software Engineer - DevOps - Future Millionaire
-      </p>
-      <section>
-        <SocialLinks links={social} className="my-6 justify-center" />
-      </section>
-      <HireMeButton />
-      <DownloadResumeButton className="mx-2" />
+    <Container className="flex flex-col items-center gap-8 md:flex-row md:items-start md:justify-between max-w-full sm:max-w-5xl mx-auto">
+        <div className="order-2 md:order-1 text-center md:text-left">
+          <GreetingRotator className="mb-4" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/90">
+            Building reliable systems for real products
+          </div>
+          <Heading size="h1" className="mt-3">
+            Danish Asim
+          </Heading>
+          <Text
+            color="muted"
+            format="relaxed"
+            className="mt-4 wrap-break-words max-w-xl mx-auto md:mx-0"
+          >
+            Machine Learning, Software Engineer, DevOps, and backend architecture
+            for cloud-first products.
+          </Text>
+
+          <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-3">
+            <HireMeButton />
+            <DownloadResumeButton />
+          </div>
+
+          <section className="mt-6">
+            <SocialLinks links={social} className="justify-center md:justify-start" />
+          </section>
+        </div>
+
+        <div className="order-1 md:order-2 mx-auto md:mx-0 w-fit">
+          <div>
+            <Image
+              src="/danish-1.webp"
+              alt="Danish Asim"
+              width={320}
+              height={320}
+              className="shadow-2xl rounded-4xl"
+            />
+          </div>
+        </div>
     </Container>
   );
 }
