@@ -3,6 +3,17 @@ import { ProjectItem } from "@/types/types";
 
 export const Projects: ProjectItem[] = [
     {
+      image: "/projects/danishasim.png",
+      title: "My Portfolio Website",
+      desc: "My Baby!",
+      bullets: [
+        "Built a personal portfolio with Next.js App Router, TypeScript, and Tailwind CSS to showcase projects, experience, skills, and certifications.",
+        "Designed a modular, section‑based layout with reusable UI components and scroll‑triggered reveal animations.",
+        "Set up a GitHub Actions CI/CD pipeline to build the app and deploy the static export to cPanel via FTP on each main push."
+      ],
+      link: [{link: "https://danishasim.com", text: PROJECT_LINK_TYPE.WEB}],
+    },
+    {
       image: "/projects/code_vuln.png",
       title: "Code Vulnerability Identification and Mitigation",
       desc: "Identification & Mitigation of C/C++ Code Vulnerabilities leveraging Gemeni Pro",
