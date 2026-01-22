@@ -6,8 +6,8 @@ import Reveal from "@/components/ui/Reveal";
 
 const experiences = [
   {
-    title: "Graduate Assistant",
-    subtitle: "University of Michigan",
+    title: "University of Michigan",
+    subtitle: "Graduate Assistant",
     period: "Sep 2024 – Aug 2025",
     // description: "Assisted in digital programs and initiatives for the library, supporting research and content operations.",
     location: "Michigan, USA",
