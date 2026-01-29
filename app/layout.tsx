@@ -12,8 +12,54 @@ const googleSans = Google_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Danish Asim",
-  description: "Whassup Amigos!",
+  metadataBase: new URL("https://danishasim.com"),
+  title: {
+    default: "Danish Asim",
+    template: "%s | Danish Asim",
+  },
+  description:
+    "Personal portfolio of Danish Asim — software engineer building scalable systems and product experiences across web, cloud, and AI.",
+  applicationName: "Danish Asim Portfolio",
+  authors: [{ name: "Danish Asim" }],
+  creator: "Danish Asim",
+  category: "Technology",
+  keywords: [
+    "Danish Asim",
+    "software engineer",
+    "full-stack",
+    "cloud",
+    "distributed systems",
+    "AI",
+    "Next.js",
+    "portfolio",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/",
+    title: "Danish Asim",
+    description:
+      "Personal portfolio of Danish Asim — software engineer building scalable systems and product experiences across web, cloud, and AI.",
+    siteName: "Danish Asim",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Danish Asim",
+    description:
+      "Personal portfolio of Danish Asim — software engineer building scalable systems and product experiences across web, cloud, and AI.",
+    creator: "@danitrical",
+  },
 };
 
 export default function RootLayout({
