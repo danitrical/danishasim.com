@@ -4,7 +4,7 @@ import Heading from "@/components/ui/Heading";
 import { widget_gap } from "@/data/style-config";
 import Reveal from "@/components/ui/Reveal";
 
-const experiences = [
+const industrialExperiences = [
   {
     title: "University of Michigan",
     subtitle: "Graduate Assistant",
@@ -52,6 +52,26 @@ const experiences = [
   },
   
 ];
+const academicExperiences = [
+  {
+    title: "University of Punjab",
+    subtitle: "Course Instructor - Web And Mobile App Development",
+    period: "Mar 2022 – Aug 2022",
+    // description: "Assisted in digital programs and initiatives for the library, supporting research and content operations.",
+    location: "Lahore, Pakistan",
+    icon: "/university/uop.png",
+    flag: "🇵🇰",
+  },
+  {
+    title: "Corvit Systems",
+    subtitle: "Course Instructor - Software Development",
+    period: "Jun 2023 – Dec 2023",
+    // description: "Developed scalable cloud applications and implemented security best practices across projects.",
+    location: "Lahore, Pakistan",
+    icon: "/company/corvit.webp",
+    flag: "🇵🇰",
+  },
+];
 
 const education = [
   {
@@ -80,10 +100,18 @@ export default function ExperienceEducation() {
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
           <Heading size="h2" className="text-white mb-5">
-            Experience
+            Industrial Experience
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
-            {experiences.map((exp, idx) => (
+            {industrialExperiences.map((exp, idx) => (
+              <TimelineCard key={idx} {...exp} />
+            ))}
+          </div>
+          <Heading size="h2" className="text-white my-2">
+            Academic Experience
+          </Heading>
+          <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
+            {academicExperiences.map((exp, idx) => (
               <TimelineCard key={idx} {...exp} />
             ))}
           </div>
