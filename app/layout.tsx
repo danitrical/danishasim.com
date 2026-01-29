@@ -70,6 +70,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="icon" href="/favicon.webp" sizes="any" />
+        <link rel="apple-touch-icon" href="/favicon.webp" sizes="any" />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
           strategy="afterInteractive"
