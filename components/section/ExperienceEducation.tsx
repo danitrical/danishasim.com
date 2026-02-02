@@ -7,6 +7,7 @@ import Reveal from "@/components/ui/Reveal";
 const industrialExperiences = [
   {
     title: "University of Michigan",
+    titleLink: "https://umdearborn.edu",
     subtitle: "Graduate Assistant",
     period: "Sep 2024 – Aug 2025",
     // description: "Assisted in digital programs and initiatives for the library, supporting research and content operations.",
@@ -16,6 +17,7 @@ const industrialExperiences = [
   },
   {
     title: "Makro Pro",
+    titleLink: "https://makro.pro",
     subtitle: "Senior Software Engineer",
     period: "Jan 2023 – Present",
     // description: "Developed scalable cloud applications and implemented security best practices across projects.",
@@ -25,6 +27,7 @@ const industrialExperiences = [
   },
   {
     title: "Retailo Technologies",
+    titleLink: "https://www.retailo.co",
     subtitle: "Software Engineer II",
     period: "Apr 2022 – Aug 2023",
     // description: "Developed scalable cloud applications and implemented security best practices across projects.",
@@ -34,6 +37,7 @@ const industrialExperiences = [
   },
   {
     title: "Hungry Epos",
+    titleLink: "https://hungryepos.com/",
     subtitle: "Frontend Developer (Angular/React)",
     period: "Nov 2021 – Apr 2022",
     // description: "Developed scalable cloud applications and implemented security best practices across projects.",
@@ -43,6 +47,7 @@ const industrialExperiences = [
   },
   {
     title: "Rex Technologies",
+    titleLink: "https://rextech.pk/",
     subtitle: "All Rounder Developer - Part Time",
     period: "Oct 2018 – Jul 2021",
     // description: "Developed scalable cloud applications and implemented security best practices across projects.",
@@ -55,6 +60,7 @@ const industrialExperiences = [
 const academicExperiences = [
   {
     title: "University of Punjab",
+    titleLink: "https://www.pu.edu.pk",
     subtitle: "Course Instructor - Web And Mobile App Development",
     period: "Mar 2022 – Aug 2022",
     // description: "Assisted in digital programs and initiatives for the library, supporting research and content operations.",
@@ -64,6 +70,7 @@ const academicExperiences = [
   },
   {
     title: "Corvit Systems",
+    titleLink: "https://corvit.com",
     subtitle: "Course Instructor - Software Development",
     period: "Jun 2023 – Dec 2023",
     // description: "Developed scalable cloud applications and implemented security best practices across projects.",
@@ -77,6 +84,7 @@ const education = [
   {
     title: "M.Engg Cloud Engineering",
     subtitle: "University of Maryland, College Park",
+    subtitleLink: "https://umd.edu",
     period: "2024 – 2026",
     // description: "Focused on AI-based projects and cloud computing applications.",
     location: "Maryland, USA",
@@ -86,6 +94,7 @@ const education = [
   {
     title: "BSc Electrical Engineering",
     subtitle: "University of the Punjab",
+    subtitleLink: "https://www.pu.edu.pk",
     period: "2017 – 2021",
     // description: "Focused on AI-based projects and cloud computing applications.",
     location: "Lahore, Pakistan",
@@ -99,16 +108,19 @@ export default function ExperienceEducation() {
     <section id="experience">
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white mb-5">
-            Industrial Experience
+          <Heading size="h2" className="text-white">
+            Experiences
+          </Heading>
+          <Heading size="h4" className="text-white my-2">
+            Industrial
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
             {industrialExperiences.map((exp, idx) => (
               <TimelineCard key={idx} {...exp} />
             ))}
           </div>
-          <Heading size="h2" className="text-white my-2">
-            Academic Experience
+          <Heading size="h4" className="text-white my-2">
+            Academic
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
             {academicExperiences.map((exp, idx) => (
