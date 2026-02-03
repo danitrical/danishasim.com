@@ -28,31 +28,32 @@ export default function ProjectsSection({
   return (
     <section>
       <Container>
-        <Reveal>
-          {
-            !page ? 
+        {!page ? (
+          <Reveal>
             <Heading size="h2" className="text-white mb-5">
-            Projects
-          </Heading> : null
-          }
-          <div className={gridClasses}>
-            {visibleProjects.map((slide, index) => (
-              <GlassCardConfigured
-                key={index}
-                image={slide.image}
-                title={slide.title}
-                desc={slide.desc}
-                link={slide.link}
-                bullets={slide.bullets}
-              />
-            ))}
-          </div>
+              Projects
+            </Heading>
+          </Reveal>
+        ) : null}
 
-          {shouldShowMore ? (
-            <div className="mt-8 flex justify-center">
-              <Link
-                href="/projects"
-                className="
+        <div className={gridClasses}>
+          {visibleProjects.map((slide, index) => (
+            <GlassCardConfigured
+              key={index}
+              image={slide.image}
+              title={slide.title}
+              desc={slide.desc}
+              link={slide.link}
+              bullets={slide.bullets}
+            />
+          ))}
+        </div>
+
+        {shouldShowMore ? (
+          <div className="mt-8 flex justify-center">
+            <Link
+              href="/projects"
+              className="
                   inline-flex items-center gap-2
                   px-5 py-3
                   rounded-full
@@ -64,12 +65,11 @@ export default function ProjectsSection({
                   hover:shadow-[0_0_30px_rgba(255,255,255,0.25)]
                   transition-all duration-300
                 "
-              >
-                More Projects
-              </Link>
-            </div>
-          ) : null}
-        </Reveal>
+            >
+              More Projects
+            </Link>
+          </div>
+        ) : null}
       </Container>
     </section>
   );

@@ -20,11 +20,13 @@ const renderBullets = (bullets: string[]) => bullets.length ? (<div className="f
 export const GlassCardConfigured = ({image, title, desc, link, bullets}: ProjectItem) => {  
   return (
   <GlassCard className="flex flex-col gap-3">
-      <div className="w-full h-48 sm:h-56 md:h-80 overflow-hidden rounded-lg perspective-distant-1000">
-        <img
+      <div className="relative w-full aspect-square overflow-hidden rounded-lg perspective-distant-1000">
+        <Image
           src={image}
           alt={title}
-          className="w-full h-full object-cover rounded-xl transition-transform duration-500 transform hover:rotate-y-3 hover:rotate-x-3 hover:scale-105"
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          className="object-cover rounded-xl transition-transform duration-500 transform hover:rotate-y-3 hover:rotate-x-3 hover:scale-105"
         />
       </div>
       <Heading size="h6" className="text-white mt-2">
