@@ -37,7 +37,7 @@ export default function DownloadResumeButton({
       aria-label="Download Resume"
       onClick={trackResumeDownload}
     >
-      <Image src='icons/download.svg' alt="hire-me" width={18} height={18} />
+      <Image src='/icons/download.svg' alt="hire-me" width={18} height={18} />
       <span className="hidden sm:inline">{label}</span>
     </a>
   );

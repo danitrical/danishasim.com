@@ -37,7 +37,7 @@ export default function HireMeButton({
       aria-label="Hire Me"
       onClick={trackEmailClick}
     >
-      <Image src='icons/mail.svg' alt="hire-me" width={18} height={18} />
+      <Image src='/icons/mail.svg' alt="hire-me" width={18} height={18} />
       <span className="hidden sm:inline">{label}</span>
     </a>
   );

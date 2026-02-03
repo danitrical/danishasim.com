@@ -8,10 +8,10 @@ import Image from "next/image";
 import { ProjectItem } from "@/types/types";
 
 const LINK_IMAGE = {
-  WEB: 'icons/web.png',
-  ANDROID: 'icons/android.svg',
-  IOS: 'icons/apple.svg',
-  GIT: 'icons/github.svg',
+  WEB: '/icons/web.png',
+  ANDROID: '/icons/android.svg',
+  IOS: '/icons/apple.svg',
+  GIT: '/icons/github.svg',
 }
 
 const getLinkImage = (text: PROJECT_LINK_TYPE) => LINK_IMAGE[text];
