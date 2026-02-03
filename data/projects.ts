@@ -5,7 +5,7 @@ export const Projects: ProjectItem[] = [
     {
       image: "/projects/danishasim.png",
       title: "My Portfolio Website",
-      desc: "My Baby!",
+      desc: "My Personal Portfolio",
       bullets: [
         "Built a personal portfolio with Next.js App Router, TypeScript, and Tailwind CSS to showcase projects, experience, skills, and certifications.",
         "Designed a modular, section‑based layout with reusable UI components and scroll‑triggered reveal animations.",

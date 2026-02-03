@@ -30,7 +30,7 @@ export default function ProjectsSection({
       <Container>
         {!page ? (
           <Reveal>
-            <Heading size="h2" className="text-white mb-5">
+            <Heading size="h2" className="text-white mb-10">
               Projects
             </Heading>
           </Reveal>
