@@ -40,7 +40,7 @@ export default function HeroIntro() {
       </Reveal>
 
       <Reveal
-        className="order-1 md:order-2 mx-auto md:mx-0 w-full max-w-60 sm:max-w-75 md:max-w-90"
+        className="order-1 md:order-2 mx-auto md:mx-0 w-full max-w-45 sm:max-w-57.5 md:max-w-70"
         delay={120}
       >
         <Image
