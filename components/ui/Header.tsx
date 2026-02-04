@@ -4,6 +4,7 @@ import Link from "next/link";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Projects", href: "/projects" },
+  { label: "Testimonials", href: "/testimonials" },
   { label: "Experience", href: "/#experience" },
   { label: "Skills", href: "/#skills" },
 ];

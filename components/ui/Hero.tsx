@@ -4,10 +4,12 @@ import EducationSection from "../section/EducationSection";
 import ProjectsSlider from "../section/ProjectsSlider";
 import SkillsSection from "../section/SkillsSection";
 import Certifications from "../section/CertificationsSection";
+import TestimonialsSection from "../section/TestimonialsSection";
 import AboutSection from "../section/AboutSection";
 import HeroIntro from "@/components/ui/HeroIntro";
 import { section_gap } from "@/data/style-config";
 import SectionStack from "@/components/layout/SectionStack";
+import { HOME_TESTIMONIAL_LIMIT } from "@/data/testimonials";
 
 export default function Hero() {
   return (
@@ -21,6 +23,11 @@ export default function Hero() {
             <EducationSection />
             <SkillsSection />
             <ProjectsSlider limit={3} />
+            <TestimonialsSection
+              limit={HOME_TESTIMONIAL_LIMIT}
+              showMoreButton
+              layout="marquee"
+            />
             <Certifications />
           </SectionStack>
         </Container>

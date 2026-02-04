@@ -18,7 +18,7 @@ const industrialExperiences = [
     subtitle: "Makro Pro",
     subtitleLink: "https://makro.pro",
     title: "Senior Software Engineer",
-    period: "Jan 2023 – Present",
+    period: "Jan 2023 – Aug 2024",
     location: "Bangkok, Thailand",
     icon: "/company/makro.png",
     flag: "🇹🇭",
