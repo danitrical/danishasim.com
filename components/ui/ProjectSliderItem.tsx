@@ -16,8 +16,34 @@ const LINK_IMAGE = {
 
 const getLinkImage = (text: PROJECT_LINK_TYPE) => LINK_IMAGE[text];
 
-const renderBullets = (bullets: string[]) => bullets.length ? (<div className="flex flex-col gap-2 mb-2">{bullets.map((_, i) => (<Text size="sm" key={i}>{`${i+1}. ${_}`}</Text>))}</div>) : '';
-export const GlassCardConfigured = ({image, title, desc, link, bullets}: ProjectItem) => {  
+const renderBullets = (bullets: string[]) =>
+  bullets.length ? (
+    <div className="flex flex-col gap-2 mb-2">
+      {bullets.map((_, i) => (
+        <Text size="sm" key={i}>{`${i + 1}. ${_}`}</Text>
+      ))}
+    </div>
+  ) : (
+    ""
+  );
+
+const renderCategories = (categories: string[]) =>
+  categories.length ? (
+    <div className="flex flex-wrap gap-2 mb-2">
+      {categories.map((category) => (
+        <span
+          key={category}
+          className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-lg text-white/90"
+        >
+          {category}
+        </span>
+      ))}
+    </div>
+  ) : (
+    ""
+  );
+
+export const GlassCardConfigured = ({ image, title, desc, link, bullets, categories }: ProjectItem) => {  
   return (
   <GlassCard className="flex flex-col gap-3">
       <div className="relative w-full aspect-square overflow-hidden rounded-lg perspective-distant-1000">
@@ -33,6 +59,7 @@ export const GlassCardConfigured = ({image, title, desc, link, bullets}: Project
         {title}
       </Heading>
       <p className="text-gray-400 text-sm sm:text-base wrap-break-words mb-2">{desc}</p>
+      { renderCategories(categories) }
       { renderBullets(bullets) }
       <div className="mt-3 flex flex-row gap-3 justify-left items-end">
         {

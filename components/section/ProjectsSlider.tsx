@@ -74,7 +74,7 @@ export default function ProjectsSection({
                   aria-pressed={isActive}
                   onClick={() => setActiveCategory(category)}
                   className={cn(
-                    "px-4 py-2 rounded-full border text-sm font-medium transition backdrop-blur-md",
+                    "px-4 py-2 rounded-full border text-lg font-medium transition backdrop-blur-md",
                     isActive
                       ? "bg-white/25 border-white/60 text-white shadow-[0_0_20px_rgba(255,255,255,0.18)]"
                       : "bg-white/10 border-white/20 text-gray-200 hover:bg-white/20"
