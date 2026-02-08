@@ -1,4 +1,4 @@
-import { PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
+import { PROJECT_CATEGORIES, PROJECT_LINK_TYPE } from "@/constants/PROJECTS";
 import { ProjectItem } from "@/types/types";
 
 export const Projects: ProjectItem[] = [
@@ -6,6 +6,7 @@ export const Projects: ProjectItem[] = [
       image: "/projects/danishasim.png",
       title: "My Portfolio Website",
       desc: "My Personal Portfolio",
+      categories: [PROJECT_CATEGORIES.WEB],
       bullets: [
         "Built a personal portfolio with Next.js App Router, TypeScript, and Tailwind CSS to showcase projects, experience, skills, and certifications.",
         "Designed a modular, section‑based layout with reusable UI components and scroll‑triggered reveal animations.",
@@ -17,6 +18,7 @@ export const Projects: ProjectItem[] = [
       image: "/projects/code_vuln.png",
       title: "Code Vulnerability Identification and Mitigation",
       desc: "Identification & Mitigation of C/C++ Code Vulnerabilities leveraging Gemeni Pro",
+      categories: [PROJECT_CATEGORIES.AI_ML, PROJECT_CATEGORIES.SECURITY],
       bullets: [
         "Built a RAG-based AI system combining Code Property Graphs (CPGs) and LLM reasoning to detect and mitigate security vulnerabilities in C/C++ code.",
         "Engineered a multi-agent architecture, where specialized agents analyze distinct vulnerability classes and resolve conflicting signals on shared code paths.",
@@ -28,6 +30,7 @@ export const Projects: ProjectItem[] = [
       image: "/projects/makro-web-app-1.webp",
       title: "Makro Pro - 🖥️",
       desc: "A B2C E-commerce web platform 🇹🇭",
+      categories: [PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.E_COMMERCE],
       bullets: [
         "Architected event-driven backend systems using Kafka, NestJS, and GraphQL to replace legacy batch workflows and enable real-time inventory accuracy at scale.",
         "Designed demand-based ordering and delivery-slot orchestration, automating purchase order generation while reducing unnecessary stock holding.",
@@ -39,6 +42,7 @@ export const Projects: ProjectItem[] = [
       image: "/projects/abet.png",
       title: "ABET Accreditation Document Generation System",
       desc: "AI-driven ABET accreditation automation using RAG and OpenAI.",
+      categories: [PROJECT_CATEGORIES.AI_ML],
       bullets: [
         "Built a RAG-based AI system to automate ABET accreditation document generation using LLMs and vector search.",
   "Mapped student assessment data to ABET outcomes (1–7) through automated reasoning pipelines.",
@@ -51,6 +55,7 @@ export const Projects: ProjectItem[] = [
       image: "/projects/makro-app-transparent-nl.webp",
       title: "Makro Pro - 📱",
       desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
+      categories: [PROJECT_CATEGORIES.MOBILE, PROJECT_CATEGORIES.E_COMMERCE],
       bullets: [
         "Improved React Native performance on low-end devices by debugging JS thread contention and optimizing list rendering with FlashList.",
   "Ensured low-latency mobile API responses through backend coordination and response optimization under unreliable network conditions.",
@@ -63,6 +68,7 @@ export const Projects: ProjectItem[] = [
         image: "/projects/retailo-go.webp",
         title: "Retailo Go - 📱",
         desc: "Warehouse Agents Operations App",
+        categories: [PROJECT_CATEGORIES.MOBILE],
         bullets: [],
         link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailogo&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}],
       },
@@ -70,6 +76,7 @@ export const Projects: ProjectItem[] = [
         image: "/company/retailo-new.png",
         title: "Retailo - 📱",
         desc: "A B2B Retail E-commerce Platform",
+        categories: [PROJECT_CATEGORIES.MOBILE, PROJECT_CATEGORIES.E_COMMERCE],
         bullets: [],
         link: [{link: "https://play.google.com/store/apps/details?id=com.app.retailerapp&hl=en_US", text: PROJECT_LINK_TYPE.ANDROID}, {link: "https://apps.apple.com/in/app/retailo-b2b-retailer-app/id1607963433", text: PROJECT_LINK_TYPE.IOS}],
       },
@@ -77,6 +84,7 @@ export const Projects: ProjectItem[] = [
         image: "/projects/yadgar.webp",
         title: "Yadgar Kebab House - 🖥️",
         desc: "Restaurant E-commerce Platform",
+        categories: [PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.E_COMMERCE],
         bullets: [],
         link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
       },

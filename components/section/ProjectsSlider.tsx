@@ -1,9 +1,31 @@
+"use client";
+
+import { useState } from "react";
 import Container from "@/components/layout/Container";
 import Heading from "@/components/ui/Heading";
+import Text from "@/components/ui/Text";
 import { GlassCardConfigured } from "../ui/ProjectSliderItem";
 import { Projects } from "@/data/projects";
 import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
+import { cn } from "@/lib/utils";
+import { PROJECT_CATEGORIES } from "@/constants/PROJECTS";
+
+const CATEGORY_ORDER = [PROJECT_CATEGORIES.ALL, PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.MOBILE, PROJECT_CATEGORIES.AI_ML, PROJECT_CATEGORIES.E_COMMERCE, PROJECT_CATEGORIES.SECURITY];
+
+const FINAL_PROJECT_CATEGORIES = (() => {
+  const categorySet = new Set<PROJECT_CATEGORIES>();
+  Projects.forEach((project) => {
+    project.categories.forEach((category: PROJECT_CATEGORIES) => categorySet.add(category));
+  });
+
+  const ordered = CATEGORY_ORDER.filter((category) => categorySet.has(category));
+  const extras = Array.from(categorySet).filter(
+    (category: PROJECT_CATEGORIES) => !CATEGORY_ORDER.includes(category)
+  );
+
+  return [PROJECT_CATEGORIES.ALL, ...ordered, ...extras];
+})();
 
 interface ProjectsSectionProps {
   limit?: number;
@@ -18,7 +40,12 @@ export default function ProjectsSection({
   layout = "default",
   page = false,
 }: ProjectsSectionProps) {
+  const [activeCategory, setActiveCategory] = useState(PROJECT_CATEGORIES.ALL);
   const visibleProjects = typeof limit === "number" ? Projects.slice(0, limit) : Projects;
+  const filteredProjects =
+    activeCategory === PROJECT_CATEGORIES.ALL
+      ? visibleProjects
+      : visibleProjects.filter((project) => project.categories.includes(activeCategory));
   const shouldShowMore =
     showMoreButton && typeof limit === "number" && Projects.length > limit;
   const gridClasses =
@@ -36,18 +63,51 @@ export default function ProjectsSection({
           </Reveal>
         ) : null}
 
-        <div className={gridClasses}>
-          {visibleProjects.map((slide, index) => (
-            <GlassCardConfigured
-              key={index}
-              image={slide.image}
-              title={slide.title}
-              desc={slide.desc}
-              link={slide.link}
-              bullets={slide.bullets}
-            />
-          ))}
-        </div>
+        {page ? (
+          <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
+            {FINAL_PROJECT_CATEGORIES.map((category) => {
+              const isActive = activeCategory === category;
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  aria-pressed={isActive}
+                  onClick={() => setActiveCategory(category)}
+                  className={cn(
+                    "px-4 py-2 rounded-full border text-sm font-medium transition backdrop-blur-md",
+                    isActive
+                      ? "bg-white/25 border-white/60 text-white shadow-[0_0_20px_rgba(255,255,255,0.18)]"
+                      : "bg-white/10 border-white/20 text-gray-200 hover:bg-white/20"
+                  )}
+                >
+                  {category}
+                </button>
+              );
+            })}
+          </div>
+        ) : null}
+
+        {filteredProjects.length ? (
+          <div className={gridClasses}>
+            {filteredProjects.map((slide) => (
+              <GlassCardConfigured
+                key={slide.title}
+                image={slide.image}
+                title={slide.title}
+                desc={slide.desc}
+                categories={slide.categories}
+                link={slide.link}
+                bullets={slide.bullets}
+              />
+            ))}
+          </div>
+        ) : (
+          <div className="py-12 text-center">
+            <Text size="lg" color="muted">
+              No projects found for {activeCategory}.
+            </Text>
+          </div>
+        )}
 
         {shouldShowMore ? (
           <div className="mt-8 flex justify-center">
