@@ -27,6 +27,18 @@ export const Projects: ProjectItem[] = [
       link: [{link: "https://github.com/danitrical/code-vulnerability-detection-and-mitigation", text: PROJECT_LINK_TYPE.GIT}],
     },
     {
+      image: "/projects/etl.webp",
+      title: "ETL Pipeline for NVD Database",
+      desc: "Extract, Transform, and Load (ETL) pipeline for the National Vulnerability Database (NVD)",
+      categories: [PROJECT_CATEGORIES.DATA],
+      bullets: [
+        "Fetch and process NVD CVE 2.0 JSON feeds, handling schema validation, deduplication, and versioned output generation.",
+        "Normalise the data by extracting and structuring key fields such as CVE ID, description, severity scores, affected products, and published dates.",
+        "Mapped CVE records by products and their vendors using metadata from the CPE dictionary.",
+      ],
+      link: [],
+    },
+    {
       image: "/projects/makro-web-app-1.webp",
       title: "Makro Pro - 🖥️",
       desc: "A B2C E-commerce web platform 🇹🇭",
@@ -87,5 +99,13 @@ export const Projects: ProjectItem[] = [
         categories: [PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.E_COMMERCE],
         bullets: [],
         link: [{link: "https://www.yadgar.co.uk/", text: PROJECT_LINK_TYPE.WEB}],
+      },
+      {
+        image: "/projects/covid.jpg",
+        title: "Covid-19 Early Diagnosis & Growth Prognosis System - 🖥️",
+        desc: "AI-powered system for early diagnosis and prognosis of Covid-19",
+        categories: [PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.AI_ML],
+        bullets: [],
+        link: [{link: "/docs/covid-19-growth-prognosis-system.pdf", text: PROJECT_LINK_TYPE.DOC}, {link: "https://github.com/danitrical/med360-fyp", text: PROJECT_LINK_TYPE.GIT}],
       },
   ];

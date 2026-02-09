@@ -8,7 +8,7 @@ const industrialExperiences = [
   {
     subtitle: "University of Michigan",
     subtitleLink: "https://umdearborn.edu",
-    title: "Graduate Assistant",
+    title: "Research Assistant - LLMs",
     period: "Sep 2024 – Aug 2025",
     location: "Michigan, USA",
     icon: "/company/umich.jpg",

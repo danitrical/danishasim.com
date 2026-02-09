@@ -130,6 +130,14 @@ export default function ProjectsSection({
             </Link>
           </div>
         ) : null}
+
+        {page ? (
+          <Reveal>
+            <Heading size="h5" className="text-white mt-10 text-center">
+              Danish is still working to add all the projects here. Stay tuned! 😉
+            </Heading>
+          </Reveal>
+        ) : null}
       </Container>
     </section>
   );

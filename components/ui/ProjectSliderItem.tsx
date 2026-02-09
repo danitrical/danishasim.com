@@ -12,6 +12,7 @@ const LINK_IMAGE = {
   ANDROID: '/icons/android.svg',
   IOS: '/icons/apple.svg',
   GIT: '/icons/github.svg',
+  DOC: '/icons/doc.png',
 }
 
 const getLinkImage = (text: PROJECT_LINK_TYPE) => LINK_IMAGE[text];
