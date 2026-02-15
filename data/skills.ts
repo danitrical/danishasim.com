@@ -98,11 +98,25 @@ export const skills = [
       { name: "NumPy", icon: "/icons/numpy.svg" },
       { name: "Pandas", icon: "/icons/pandas.svg" },
       { name: "PyTorch", icon: "/icons/pytorch.svg" },
-      { name: "OpenAI", icon: "/icons/openai.png" },
+      { name: "OpenAI", icon: "/icons/openai.svg" },  
       { name: "RAG", icon: "/icons/rag.svg" },
       { name: "Gemini", icon: "/icons/gemeni.svg" },
       { name: "LangChain", icon: "/icons/langchain.svg" },
       { name: "Matplotlib", icon: "/icons/matplotlib.svg" },
+    ],
+  },
+  {
+    category: "Agentic AI",
+    items: [
+      { name: "n8n", icon: "/icons/n8n.svg" },
+    ],
+  },
+  {
+    category: "Integrations",
+    items: [
+      { name: "Notion", icon: "/icons/notion.svg" },
+      { name: "Slack", icon: "/icons/slack.svg" },
+      { name: "OpenAI", icon: "/icons/openai.svg" },  
     ],
   },
 ];
