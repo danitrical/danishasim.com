@@ -19,6 +19,7 @@ export default function Hero() {
           <HeroIntro />
           <SectionStack>
             <AboutSection />
+            <Certifications />
             <ExperienceSection />
             <EducationSection />
             <SkillsSection />
@@ -28,7 +29,6 @@ export default function Hero() {
               showMoreButton
               layout="marquee"
             />
-            <Certifications />
           </SectionStack>
         </Container>
       </section>

@@ -57,7 +57,7 @@ export default function ProjectsSection({
       <Container>
         {!page ? (
           <Reveal>
-            <Heading size="h3" className="text-white mb-10">
+            <Heading size="h3" className="text-white mb-10  text-center">
               Projects
             </Heading>
           </Reveal>

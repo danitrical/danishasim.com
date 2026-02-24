@@ -10,7 +10,7 @@ export default function SkillsSection() {
     <section id="skills">
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h3" className="text-white">
+          <Heading size="h3" className="text-white text-center mb-5">
             Skills
           </Heading>
 

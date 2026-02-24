@@ -26,31 +26,31 @@ const certifications = [
     link: "https://www.credly.com/badges/4b80ced8-098e-4140-a0d9-c1afdd096648",
     image: "/creds/badges/azure-ai-fundamentals.png",
   },
-  {
-    title: "Scrimba - Learn Typescript",
-    link: "https://www.coursera.org/account/accomplishments/verify/S38E932XW7QH",
-    image: "/icons/typescript.svg",
-  },
-  {
-    title: "JavaScript (Basic) Certificate",
-    link: "https://www.hackerrank.com/certificates/dd9e41c30ab6",
-    image: "/icons/javascript.svg",
-  },
-  {
-    title: "Problem Solving (Basic) Certificate",
-    link: "https://www.hackerrank.com/certificates/ccbab8d02d82",
-    image: "/creds/hackerrank.jpeg",
-  },
-  {
-    title: "SQL (Basic) Certificate",
-    link: "https://www.hackerrank.com/certificates/5d54b809aef9",
-    image: "/icons/mysql.svg",
-  },
-  {
-    title: "AI Python for Beginners",
-    link: "https://www.coursera.org/account/accomplishments/verify/8QI89HABBF38",
-    image: "/icons/python.svg",
-  },
+  // {
+  //   title: "Scrimba - Learn Typescript",
+  //   link: "https://www.coursera.org/account/accomplishments/verify/S38E932XW7QH",
+  //   image: "/icons/typescript.svg",
+  // },
+  // {
+  //   title: "JavaScript (Basic) Certificate",
+  //   link: "https://www.hackerrank.com/certificates/dd9e41c30ab6",
+  //   image: "/icons/javascript.svg",
+  // },
+  // {
+  //   title: "Problem Solving (Basic) Certificate",
+  //   link: "https://www.hackerrank.com/certificates/ccbab8d02d82",
+  //   image: "/creds/hackerrank.jpeg",
+  // },
+  // {
+  //   title: "SQL (Basic) Certificate",
+  //   link: "https://www.hackerrank.com/certificates/5d54b809aef9",
+  //   image: "/icons/mysql.svg",
+  // },
+  // {
+  //   title: "AI Python for Beginners",
+  //   link: "https://www.coursera.org/account/accomplishments/verify/8QI89HABBF38",
+  //   image: "/icons/python.svg",
+  // },
 ];
 
 
@@ -59,8 +59,8 @@ export default function Certifications() {
     <section>
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h3" className="text-white mb-5">
-            Certifications
+          <Heading size="h3" className="text-white mb-5 text-center">
+            Professional Certifications
           </Heading>
 
           <Marquee>

@@ -30,7 +30,7 @@ export default function EducationSection() {
     <section id="education">
       <Container className={`flex flex-col ${widget_gap}`}>
         <Reveal>
-          <Heading size="h3" className="text-white">
+          <Heading size="h3" className="text-white text-center mb-5">
             Education
           </Heading>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

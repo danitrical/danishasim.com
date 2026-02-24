@@ -94,7 +94,7 @@ export default function TestimonialsSection({
     <section id="testimonials">
       <Container className={`flex flex-col ${widget_gap}`}>
         {showSectionHeader ? (
-          <Reveal>
+          <Reveal className="text-center">
             <Heading size="h3" className="text-white">
               Testimonials
             </Heading>
