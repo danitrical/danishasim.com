@@ -34,7 +34,7 @@ export default function TimelineCard({
           {icon && (
             <img src={icon} alt={title} className="w-8 h-8 rounded sm:w-10 sm:h-10 object-contain" />
           )}
-          <h3 className="text-lg sm:text-xl md:text-2xl font-semibold wrap-break-words">
+          <Heading size="h4" className="text-lg sm:text-xl md:text-2xl font-semibold">
             {titleLink ? (
               <a
                 href={titleLink}
@@ -47,7 +47,7 @@ export default function TimelineCard({
             ) : (
               title
             )}
-          </h3>
+          </Heading>
         </div>
         {period && (
           <span className="text-gray-400 text-sm sm:text-base">{period}</span>

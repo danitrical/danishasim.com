@@ -1,4 +1,5 @@
 import GlassCard from "./GlassCard";
+import Heading from "./Heading";
 
 export default function ProjectCard({
   title,
@@ -9,7 +10,9 @@ export default function ProjectCard({
 }) {
   return (
     <GlassCard className="space-y-3">
-      <h3 className="text-xl font-medium">{title}</h3>
+      <Heading size="h3" className="text-xl font-medium">
+        {title}
+      </Heading>
       <p className="text-gray-400 text-sm">
         {description}
       </p>

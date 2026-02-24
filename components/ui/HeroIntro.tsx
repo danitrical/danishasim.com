@@ -17,7 +17,7 @@ export default function HeroIntro() {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/90">
             Building reliable systems for real products
           </div>
-          <Heading size="h1" className="mt-3">
+          <Heading size="h3" className="mt-3">
             Danish Asim
           </Heading>
           <Text

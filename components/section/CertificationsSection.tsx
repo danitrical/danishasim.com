@@ -59,7 +59,7 @@ export default function Certifications() {
     <section>
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white mb-5">
+          <Heading size="h3" className="text-white mb-5">
             Certifications
           </Heading>
 

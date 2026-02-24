@@ -10,16 +10,16 @@ export default function SkillsSection() {
     <section id="skills">
       <Container className={`flex flex-col  ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white">
+          <Heading size="h3" className="text-white">
             Skills
           </Heading>
 
           <div className="grid grid-cols-1 md:grid-cols-3 sm:grid-cols-1 gap-4 space-y-5">
             {skills.map((group) => (
               <div key={group.category}>
-                <h3 className="text-lg text-gray-300 mb-4">
+                <Heading size="h6" className="text-lg text-gray-300 mb-4">
                   {group.category}
-                </h3>
+                </Heading>
 
                 <div className="flex flex-wrap gap-3">
                   {group.items.map((skill) => (

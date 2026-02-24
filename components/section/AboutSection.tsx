@@ -10,7 +10,7 @@ export default function AboutSection() {
       <Container>
         <Reveal>
           <GlassCard className="p-6 sm:p-8 md:p-10 mx-auto">
-            <Heading size="h2" className="text-white mb-6 text-center">
+            <Heading size="h4" className="text-white mb-6 text-center">
               About Me
             </Heading>
 

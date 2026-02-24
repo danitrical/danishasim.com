@@ -1,6 +1,7 @@
 import Container from "@/components/layout/Container";
 import TimelineCard from "@/components/ui/TimelineCard";
 import Heading from "@/components/ui/Heading";
+import Text from "@/components/ui/Text";
 import { widget_gap } from "@/data/style-config";
 import Reveal from "@/components/ui/Reveal";
 
@@ -8,8 +9,17 @@ const industrialExperiences = [
   {
     subtitle: "University of Michigan",
     subtitleLink: "https://umdearborn.edu",
-    title: "Research Assistant - LLMs",
-    period: "Sep 2024 – Aug 2025",
+    title: "Summer Research Intern",
+    period: "Jun 2025 – Aug 2025",
+    location: "Michigan, USA",
+    icon: "/company/umich.jpg",
+    flag: "🇺🇸",
+  },
+  {
+    subtitle: "University of Michigan",
+    subtitleLink: "https://umdearborn.edu",
+    title: "Graduate Research Assistant",
+    period: "Sep 2024 – Jan 2025",
     location: "Michigan, USA",
     icon: "/company/umich.jpg",
     flag: "🇺🇸",
@@ -35,7 +45,7 @@ const industrialExperiences = [
   {
     subtitle: "Hungry Epos",
     subtitleLink: "https://hungryepos.com/",
-    title: "Frontend Developer",
+    title: "Software Engineer",
     period: "Nov 2021 – Apr 2022",
     location: "Lahore, Pakistan",
     icon: "/company/hungry-epos.jpg",
@@ -78,21 +88,30 @@ export default function ExperienceSection() {
     <section id="experience">
       <Container className={`flex flex-col ${widget_gap}`}>
         <Reveal>
-          <Heading size="h2" className="text-white">
+          <Heading size="h3" className="text-white  text-center">
             Experiences
           </Heading>
-          <Heading size="h4" className="text-white my-2">
+          <Text size="base" color="muted" className="mt-2 text-center">
+            Roles spanning industry products and academic instruction.
+          </Text>
+          <Heading size="h4" className="text-white my-2 text-center">
             Industrial
           </Heading>
-          <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
+          <Text size="base" color="muted" className="mb-4 text-center">
+            Full-time engineering roles delivering production systems at scale.
+          </Text>
+          <div className="grid grid-cols-1 md:grid-cols-1 sm:grid-cols-1 gap-6">
             {industrialExperiences.map((exp, idx) => (
               <TimelineCard key={idx} {...exp} />
             ))}
           </div>
-          <Heading size="h4" className="text-white my-2">
+          <Heading size="h4" className="text-white my-2 text-center">
             Academic
           </Heading>
-          <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
+          <Text size="base" color="muted" className="mb-4 text-center">
+            Teaching and research positions focused on applied software skills.
+          </Text>
+          <div className="grid grid-cols-1 md:grid-cols-1 sm:grid-cols-1 gap-6">
             {academicExperiences.map((exp, idx) => (
               <TimelineCard key={idx} {...exp} />
             ))}
