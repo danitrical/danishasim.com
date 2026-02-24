@@ -7,6 +7,11 @@ import Reveal from "@/components/ui/Reveal";
 
 const certifications = [
   {
+    title: "AWS Solutions Architect - Associate",
+    link: "https://www.credly.com/earner/earned/badge/ac66b2f5-9eac-4441-aa05-c632e7b47f9b",
+    image: "/creds/badges/aws-certified-solutions-architect-associate.png",
+  },
+  {
     title: "AWS Cloud Practitioner",
     link: "https://www.credly.com/badges/7a10b381-8f5c-4119-81c8-fe6f82eb4388/linked_in_profile",
     image: "/creds/badges/cloud_practitioner.png",
