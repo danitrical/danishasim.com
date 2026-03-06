@@ -6,6 +6,7 @@ import SkillsSection from "../section/SkillsSection";
 import Certifications from "../section/CertificationsSection";
 import TestimonialsSection from "../section/TestimonialsSection";
 import AboutSection from "../section/AboutSection";
+import ContactSection from "../section/ContactSection";
 import HeroIntro from "@/components/ui/HeroIntro";
 import { section_gap } from "@/data/style-config";
 import SectionStack from "@/components/layout/SectionStack";
@@ -29,6 +30,7 @@ export default function Hero() {
               showMoreButton
               layout="marquee"
             />
+            <ContactSection />
           </SectionStack>
         </Container>
       </section>

@@ -29,6 +29,7 @@ jobs:
       env:
           NEXT_PUBLIC_GA_ID: ${{ secrets.NEXT_PUBLIC_GA_ID }}
           NODE_ENV: ${{ secrets.NODE_ENV }}
+          NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY: ${{ secrets.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY }}
       run: |
         yarn build
 

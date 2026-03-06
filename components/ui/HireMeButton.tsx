@@ -9,8 +9,10 @@ type HireMeButtonProps = {
   className?: string;
 };
 
+const DEFAULT_EMAIL = "m.danishasim2000@gmail.com";
+
 export default function HireMeButton({
-  email = "m.danishasim2000@gmail.com",
+  email = DEFAULT_EMAIL,
   label = "Hire Me",
   className = "",
 }: HireMeButtonProps) {

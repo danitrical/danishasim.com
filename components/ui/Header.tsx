@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Testimonials", href: "/testimonials" },
   { label: "Experience", href: "/#experience" },
   { label: "Skills", href: "/#skills" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Header() {

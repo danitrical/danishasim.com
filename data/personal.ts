@@ -1,1 +1,1 @@
-export const phone = '+17347443268'
+export const phone = '+17347443268';
