@@ -34,6 +34,15 @@ const industrialExperiences = [
     flag: "🇹🇭",
   },
   {
+    subtitle: "Katal Technologies",
+    subtitleLink: "https://katal.pk",
+    title: "Founder & CTO",
+    period: "Feb 2024 – Aug 2024",
+    location: "Lahore, Pakistan",
+    icon: "/company/katal.png",
+    flag: "🇵🇰",
+  },
+  {
     subtitle: "Retailo Technologies",
     subtitleLink: "https://www.retailo.co",
     title: "Software Engineer II",
