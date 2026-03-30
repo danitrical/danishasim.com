@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 type WhatsAppButtonProps = {
-  phone: string; // international format WITHOUT + or spaces (e.g. "13015551234")
+  phone: string;
   message?: string;
   label?: string;
   className?: string;
@@ -30,24 +30,32 @@ export default function WhatsAppButton({
       rel="noopener noreferrer"
       aria-label="WhatsApp"
       className={`
-        inline-flex items-center gap-2
-        ${iconOnly ? "w-12 h-12 justify-center px-0" : "px-5 py-3"}
-        rounded-full
-
-        bg-emerald-400/15 backdrop-blur-lg
-        border border-emerald-300/30
-
-        text-emerald-100 font-medium
-        shadow-lg
-
-        hover:bg-emerald-400/25
-        hover:shadow-[0_0_30px_rgba(16,185,129,0.35)]
+        group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full
         transition-all duration-300
+        bg-emerald-400/15 border border-emerald-400/30
+        hover:bg-emerald-400/25 hover:border-emerald-400/60
+        hover:shadow-[0_0_28px_rgba(16,185,129,0.3)]
+        ${iconOnly ? "w-10 h-10 justify-center" : "px-5 py-2.5"}
         ${className}
       `}
     >
-      <Image src={'/icons/whatsapp.png'} alt={'whatsapp'} width={20} height={20} />
-      {!iconOnly && <span className="hidden sm:inline">{label}</span>}
+      {/* Shimmer sweep */}
+      <span
+        className="pointer-events-none absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"
+        style={{ background: "linear-gradient(90deg, transparent, rgba(16,185,129,0.08), transparent)" }}
+      />
+
+      {/* Icon */}
+      <span className="relative shrink-0 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+        <Image src="/icons/whatsapp.png" alt="" width={16} height={16} className="object-contain" />
+      </span>
+
+      {/* Label */}
+      {!iconOnly && (
+        <span className="relative hidden sm:inline text-sm font-semibold text-emerald-100 tracking-wide">
+          {label}
+        </span>
+      )}
     </a>
   );
 }

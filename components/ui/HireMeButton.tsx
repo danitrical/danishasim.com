@@ -19,28 +19,48 @@ export default function HireMeButton({
   return (
     <a
       href={`mailto:${email}?subject=Hiring%20Inquiry`}
-      className={`
-        inline-flex items-center gap-2
-        w-12 h-12 justify-center px-0
-        sm:w-auto sm:h-auto sm:justify-start sm:px-5 sm:py-3
-        rounded-full
-
-        bg-white/15 backdrop-blur-lg
-        border border-white/20
-
-        text-white font-medium
-        shadow-lg
-
-        hover:bg-white/25
-        hover:shadow-[0_0_30px_rgba(255,255,255,0.25)]
-        transition-all duration-300
-        ${className}
-      `}
       aria-label="Hire Me"
       onClick={trackEmailClick}
+      className={`group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full px-5 py-2.5 transition-all duration-300 ${className}`}
+      style={{
+        background: "linear-gradient(135deg, rgba(34,211,238,0.15), rgba(167,139,250,0.10))",
+        border: "1px solid rgba(34,211,238,0.25)",
+        boxShadow: "0 0 0 rgba(34,211,238,0)",
+      }}
+      onMouseEnter={(e) => {
+        (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 0 24px rgba(34,211,238,0.2)";
+        (e.currentTarget as HTMLAnchorElement).style.borderColor = "rgba(34,211,238,0.5)";
+      }}
+      onMouseLeave={(e) => {
+        (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 0 0 rgba(34,211,238,0)";
+        (e.currentTarget as HTMLAnchorElement).style.borderColor = "rgba(34,211,238,0.25)";
+      }}
     >
-      <Image src='/icons/mail.svg' alt="hire-me" width={18} height={18} />
-      <span className="hidden sm:inline">{label}</span>
+      {/* Shimmer sweep on hover */}
+      <span
+        className="pointer-events-none absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"
+        style={{
+          background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.07), transparent)",
+        }}
+      />
+
+      {/* Mail icon */}
+      <span className="relative shrink-0 w-4 h-4 flex items-center justify-center">
+        <Image src="/icons/mail.svg" alt="" width={16} height={16} className="object-contain" />
+      </span>
+
+      {/* Label */}
+      <span className="relative hidden sm:inline text-sm font-semibold text-white tracking-wide">
+        {label}
+      </span>
+
+      {/* Arrow — slides in on hover */}
+      <span
+        className="relative hidden sm:inline text-cyan-300 text-sm -translate-x-1 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-300"
+        aria-hidden
+      >
+        ↗
+      </span>
     </a>
   );
 }

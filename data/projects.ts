@@ -27,18 +27,6 @@ export const Projects: ProjectItem[] = [
       link: [{link: "https://github.com/danitrical/code-vulnerability-detection-and-mitigation", text: PROJECT_LINK_TYPE.GIT}],
     },
     {
-      image: "/projects/etl.webp",
-      title: "ETL Pipeline for NVD Database",
-      desc: "Extract, Transform, and Load (ETL) pipeline for the National Vulnerability Database (NVD)",
-      categories: [PROJECT_CATEGORIES.DATA],
-      bullets: [
-        "Fetch and process NVD CVE 2.0 JSON feeds, handling schema validation, deduplication, and versioned output generation.",
-        "Normalise the data by extracting and structuring key fields such as CVE ID, description, severity scores, affected products, and published dates.",
-        "Mapped CVE records by products and their vendors using metadata from the CPE dictionary.",
-      ],
-      link: [],
-    },
-    {
       image: "/projects/makro-web-app-1.webp",
       title: "Makro Pro - 🖥️",
       desc: "A B2C E-commerce web platform 🇹🇭",
@@ -49,6 +37,18 @@ export const Projects: ProjectItem[] = [
         "Engineered extensible product configuration schemas supporting complex variants and options without breaking existing APIs or impacting latency."
       ],
       link: [{link: "https://makro.pro", text: PROJECT_LINK_TYPE.WEB}],
+    },
+    {
+      image: "/projects/etl.webp",
+      title: "ETL Pipeline for NVD Database",
+      desc: "Extract, Transform, and Load (ETL) pipeline for the National Vulnerability Database (NVD)",
+      categories: [PROJECT_CATEGORIES.DATA],
+      bullets: [
+        "Fetch and process NVD CVE 2.0 JSON feeds, handling schema validation, deduplication, and versioned output generation.",
+        "Normalise the data by extracting and structuring key fields such as CVE ID, description, severity scores, affected products, and published dates.",
+        "Mapped CVE records by products and their vendors using metadata from the CPE dictionary.",
+      ],
+      link: [],
     },
     {
       image: "/projects/abet.png",

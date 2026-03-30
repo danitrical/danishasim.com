@@ -211,17 +211,17 @@ export default function ExperienceSection() {
   return (
     <section id="experience">
       <Container className={`flex flex-col ${widget_gap}`}>
-        <Reveal>
-          {/* Header */}
-          <div className="mb-10 text-center">
-            <Heading size="h3" className="text-white">
-              Experiences
-            </Heading>
-            <Text size="base" color="muted" className="mt-2">
-              Roles spanning industry products and academic instruction.
-            </Text>
-          </div>
+        <Reveal className="text-center">
+                  <div className="inline-flex items-center justify-center mb-4">
+                    <span className="inline-block rounded-full bg-cyan-500/15 border border-cyan-300/30 text-cyan-300 text-xs font-semibold tracking-widest uppercase px-4 py-1.5">
+                                    Experiences
 
+                    </span>
+                  </div>
+                  <Heading size="h4" className="text-white leading-tight">
+                    Where I{" "}
+                    <span className="font-normal text-cyan-300">worked</span>
+                  </Heading>
           {/* Timeline */}
           <div className="relative">
             {/* Continuous spine — desktop (centred) */}

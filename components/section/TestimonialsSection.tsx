@@ -187,7 +187,7 @@ export default function TestimonialsSection({
             </div>
 
             {/* Mixed-style heading */}
-            <Heading size="h2" className="text-white leading-tight">
+            <Heading size="h4" className="text-white leading-tight">
               What people say{" "}
               <span className="font-normal text-emerald-600">about me</span>
             </Heading>

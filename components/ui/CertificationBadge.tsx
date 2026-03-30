@@ -36,10 +36,10 @@ export default function CertificationBadge({
         src={image}
         alt={title}
         className="object-contain"
-        width={200}
-        height={200}
+        width={150}
+        height={150}
       />
-      <div className="font-medium text-sm sm:text-base">{title}</div>
+      {/* <div className="font-medium text-xs sm:text-base">{title}</div> */}
       <a
         href={href}
         target="_blank"
