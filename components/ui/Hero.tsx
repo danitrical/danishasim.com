@@ -19,7 +19,7 @@ export default function Hero() {
         <Container className={`mt-8 flex flex-col ${section_gap}`}>
           <HeroIntro />
           <SectionStack>
-            <AboutSection />
+            {/* <AboutSection /> */}
             <Certifications />
             <ExperienceSection />
             <EducationSection />
