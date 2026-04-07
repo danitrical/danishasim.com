@@ -95,9 +95,9 @@ export default function ContactSection() {
               Contact
             </span>
           </div>
-          <Heading size="h2" className="text-white leading-tight">
+          <Heading size="h4" className="text-white leading-tight">
             Let&apos;s work{" "}
-            <span className="italic font-normal text-cyan-300">together</span>
+            <span className="font-normal text-cyan-300">together</span>
           </Heading>
           <Text color="muted" className="mt-3 max-w-md mx-auto">
             Tell me about your project, timeline, or role. I'll reply within 24 hours.
