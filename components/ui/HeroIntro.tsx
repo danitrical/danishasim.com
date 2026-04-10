@@ -8,6 +8,7 @@ import Image from "next/image";
 import { social } from "@/data/social";
 import Text from "@/components/ui/Text";
 import Reveal from "@/components/ui/Reveal";
+import MarvelWidget from "@/components/ui/MarvelWidget";
 
 const stats = [
   { value: "4+",   label: "Years Experience" },
@@ -32,8 +33,13 @@ export default function HeroIntro() {
         style={{ background: "radial-gradient(circle, #5040b4, transparent 70%)" }}
       />
 
+      {/* ── Marvel widget ── */}
+      <Container className="max-w-full sm:max-w-5xl mx-auto pt-6 flex justify-center">
+        <MarvelWidget />
+      </Container>
+
       {/* ── Main hero row ── */}
-      <Container className="flex flex-col items-center gap-10 md:flex-row md:items-center md:justify-between max-w-full sm:max-w-5xl mx-auto pt-6 pb-10">
+      <Container className="flex flex-col items-center gap-10 md:flex-row md:items-center md:justify-between max-w-full sm:max-w-5xl mx-auto pt-4 pb-10">
 
         {/* LEFT — text content */}
         <Reveal className="order-2 md:order-1 w-full text-center md:text-left">
