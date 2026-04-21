@@ -24,7 +24,12 @@ jobs:
     - name: Install Dependencies
       run: yarn install --frozen-lockfile
 
-    # Step 4: Build and export the Next.js app
+    # Step 4: Scan for vulnerabilities
+    - name: Vulnerability Scan
+      run: yarn audit --level high
+      continue-on-error: false
+
+    # Step 5: Build and export the Next.js app
     - name: Build and Export Next.js App
       env:
           NEXT_PUBLIC_GA_ID: ${{ secrets.NEXT_PUBLIC_GA_ID }}
@@ -33,7 +38,7 @@ jobs:
       run: |
         yarn build
 
-    # Step 5: Deploy via FTP to cPanel
+    # Step 6: Deploy via FTP to cPanel
     - name: Deploy to cPanel via FTP
       uses: SamKirkland/FTP-Deploy-Action@v4.3.5
       with:
