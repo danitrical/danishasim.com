@@ -5,6 +5,7 @@ export enum PROJECT_LINK_TYPE {
   IOS = 'IOS',
   GIT = 'GIT',
   DOC = 'DOC',
+  DEVPOST = 'DEVPOST',
 }
 
 export enum PROJECT_CATEGORIES {
@@ -15,4 +16,5 @@ export enum PROJECT_CATEGORIES {
   E_COMMERCE = "🛒 E-commerce",
   SECURITY = "🔐 Security",
   DATA = "📉 DATA",
+  HACKATHON = "🏆 Hackathon",
 }

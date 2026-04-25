@@ -11,6 +11,7 @@ const LINK_IMAGE = {
   IOS: "/icons/apple.svg",
   GIT: "/icons/github.svg",
   DOC: "/icons/doc.png",
+  DEVPOST: "/icons/devpost.svg",
 };
 
 const LINK_LABEL: Record<PROJECT_LINK_TYPE, string> = {
@@ -19,6 +20,7 @@ const LINK_LABEL: Record<PROJECT_LINK_TYPE, string> = {
   IOS: "iOS",
   GIT: "GitHub",
   DOC: "Docs",
+  DEVPOST: "Devpost",
 };
 
 const getLinkImage = (text: PROJECT_LINK_TYPE) => LINK_IMAGE[text];
@@ -45,7 +47,7 @@ export const GlassCardConfigured = ({
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
 
         {/* Categories overlaid on image bottom */}
-        {categories.length > 0 && (
+        {/* {categories.length > 0 && (
           <div className="absolute bottom-3 left-3 flex flex-wrap gap-1.5">
             {categories.map((category) => (
               <span
@@ -56,7 +58,7 @@ export const GlassCardConfigured = ({
               </span>
             ))}
           </div>
-        )}
+        )} */}
       </div>
 
       {/* Card body */}

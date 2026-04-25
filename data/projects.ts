@@ -3,6 +3,22 @@ import { ProjectItem } from "@/types/types";
 
 export const Projects: ProjectItem[] = [
     {
+      image: "/projects/swipescholar.webp",
+      title: "SwipeScholar",
+      desc: "Tinder-style PhD advisor matching with AI-generated cold emails — Anthropic x Maryland Hackathon",
+      categories: [PROJECT_CATEGORIES.AI_ML, PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.HACKATHON],
+      bullets: [
+        "Built a Tinder-style professor discovery tool where students upload their resume, set target companies, and swipe through AI-ranked advisor profiles with compatibility scores.",
+        "Uniquely matched labs by funding source to student career goals, surfacing which professors' research is backed by the student's target companies.",
+        "Used OpenRouter to auto-draft personalized cold emails grounded in each professor's actual research content, reducing outreach time from hours to minutes.",
+      ],
+      link: [
+        { link: "https://devpost.com/software/swipescholar", text: PROJECT_LINK_TYPE.DEVPOST },
+        { link: "https://github.com/danitrical/SwipeScholar", text: PROJECT_LINK_TYPE.GIT },
+        { link: "https://swipe-scholar.vercel.app", text: PROJECT_LINK_TYPE.WEB },
+      ],
+    },
+    {
       image: "/projects/danishasim.png",
       title: "My Portfolio Website",
       desc: "My Personal Portfolio",
