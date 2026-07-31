@@ -17,6 +17,15 @@ type Experience = {
 
 const industrialExperiences: Experience[] = [
   {
+    subtitle: "TrueMile.AI",
+    subtitleLink: "https://truemile.ai",
+    title: "Founding Engineer",
+    period: "Jul 2026 – Present",
+    location: "San Francisco, USA",
+    icon: "/company/truemile.svg",
+    flag: "🇺🇸",
+  },
+  {
     subtitle: "University of Michigan",
     subtitleLink: "https://umdearborn.edu",
     title: "Summer Research Intern",
