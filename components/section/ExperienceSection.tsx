@@ -9,6 +9,7 @@ type Experience = {
   location: string;
   icon: string;
   flag: string;
+  yc?: string; // Y Combinator batch
 };
 
 const industrialExperiences: Experience[] = [
@@ -19,22 +20,14 @@ const industrialExperiences: Experience[] = [
     period: "Jul 2026 – Present",
     location: "San Francisco, USA",
     icon: "/company/truemile.svg",
+    yc: "F26",
     flag: "🇺🇸",
   },
   {
     subtitle: "University of Michigan",
     subtitleLink: "https://umdearborn.edu",
-    title: "Summer Research Intern",
-    period: "Jun 2025 – Aug 2025",
-    location: "Michigan, USA",
-    icon: "/company/umich.jpg",
-    flag: "🇺🇸",
-  },
-  {
-    subtitle: "University of Michigan",
-    subtitleLink: "https://umdearborn.edu",
-    title: "Graduate Research Assistant",
-    period: "Sep 2024 – Jan 2025",
+    title: "Research Assistant",
+    period: "Sep 2024 – Aug 2025",
     location: "Michigan, USA",
     icon: "/company/umich.jpg",
     flag: "🇺🇸",
@@ -122,6 +115,12 @@ function Row({ exp }: { exp: Experience }) {
             </a>
             {" · "}
             {exp.location}
+            {exp.yc && (
+              <span className="ml-3 inline-flex items-center gap-1.5 align-middle text-sm">
+                <Image src="/icons/ycombinator.svg" alt="Y Combinator" width={16} height={16} />
+                {exp.yc}
+              </span>
+            )}
           </p>
         </div>
       </div>
