@@ -3,6 +3,12 @@ import Container from "@/components/layout/Container";
 import DownloadResumeButton from "@/components/ui/DownloadResume";
 import SocialLinks from "@/components/ui/SocialLinks";
 
+const affiliations = [
+  { name: "Y Combinator", logo: "/icons/ycombinator.svg" },
+  { name: "University of Maryland", logo: "/university/umd.png" },
+  { name: "University of Michigan", logo: "/company/umich.jpg" },
+];
+
 const stats = [
   { value: "4+", label: "Years experience" },
   { value: "5M+", label: "Users served" },
@@ -19,6 +25,13 @@ export default function HeroIntro() {
           <div>
             <p className="font-semibold">Danish Asim</p>
             <p className="text-sm text-white/60">Software Engineer · Available for opportunities</p>
+            <ul className="mt-2 flex gap-2">
+              {affiliations.map(({ name, logo }) => (
+                <li key={name}>
+                  <Image src={logo} alt={name} title={name} width={24} height={24} className="h-6 w-6 rounded object-contain" />
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 
