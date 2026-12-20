@@ -1,39 +1,13 @@
-'use client'
-import HireMeButton from "@/components/ui/HireMeButton";
-import DownloadResumeButton from "@/components/ui/DownloadResume";
-import Heading from "@/components/ui/Heading";
+import Container from "@/components/layout/Container";
 import SocialLinks from "./SocialLinks";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 rounded-4xl mt-25">
-      <div
-        className="
-          max-w-7xl mx-auto
-          px-6 py-12
-
-        "
-      >
-        <div className="grid grid-cols-1 md:grid-cols-1 gap-10 items-center">
-          
-          <div className="text-center md:text-center">
-            <Heading size="h5" className="text-white">
-              Thanks For Your Visit
-            </Heading>
-            
-          </div>
-
-          <div className="flex flex-wrap justify-center gap-4">
-            <HireMeButton />
-            <DownloadResumeButton />
-          </div>
-          <SocialLinks />
-        </div>
-
-        <div className="mt-10 text-center text-md text-gray-500">
-          © {new Date().getFullYear()} Danish Asim. All rights reserved.
-        </div>
-      </div>
+    <footer className="mt-10 border-t border-white/10 py-10">
+      <Container className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-sm text-white/55">© {new Date().getFullYear()} Danish Asim</p>
+        <SocialLinks />
+      </Container>
     </footer>
   );
 }

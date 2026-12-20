@@ -5,6 +5,7 @@ export const Projects: ProjectItem[] = [
     {
       image: "/projects/swipescholar.webp",
       title: "SwipeScholar",
+      featured: true,
       desc: "Tinder-style PhD advisor matching with AI-generated cold emails — Anthropic x Maryland Hackathon",
       categories: [PROJECT_CATEGORIES.AI_ML, PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.HACKATHON],
       bullets: [
@@ -33,6 +34,7 @@ export const Projects: ProjectItem[] = [
     {
       image: "/projects/code_vuln.png",
       title: "Code Vulnerability Identification and Mitigation",
+      featured: true,
       desc: "Identification & Mitigation of C/C++ Code Vulnerabilities leveraging Gemeni Pro",
       categories: [PROJECT_CATEGORIES.AI_ML, PROJECT_CATEGORIES.SECURITY],
       bullets: [
@@ -45,6 +47,7 @@ export const Projects: ProjectItem[] = [
     {
       image: "/projects/makro-web-app-1.webp",
       title: "Makro Pro - 🖥️",
+      featured: true,
       desc: "A B2C E-commerce web platform 🇹🇭",
       categories: [PROJECT_CATEGORIES.WEB, PROJECT_CATEGORIES.E_COMMERCE],
       bullets: [
@@ -82,6 +85,7 @@ export const Projects: ProjectItem[] = [
     {
       image: "/projects/makro-app-transparent-nl.webp",
       title: "Makro Pro - 📱",
+      featured: true,
       desc: "A B2C E-commerce hybrid mobile app 🇹🇭",
       categories: [PROJECT_CATEGORIES.MOBILE, PROJECT_CATEGORIES.E_COMMERCE],
       bullets: [

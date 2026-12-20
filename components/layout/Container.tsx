@@ -7,23 +7,5 @@ export default function Container({
   children: React.ReactNode;
   className?: string;
 }) {
-  return (
-    <div
-      className={cn(
-        `
-        mx-auto 
-        w-full
-        px-4
-        sm:px-6
-        lg:px-8
-        xl:px-10
-       
-        2xl:max-w-7xl
-        `,
-        className
-      )}
-    >
-      {children}
-    </div>
-  );
+  return <div className={cn("mx-auto w-full max-w-5xl px-5 sm:px-8", className)}>{children}</div>;
 }

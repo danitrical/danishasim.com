@@ -1,68 +1,36 @@
-import Container from "@/components/layout/Container";
-import Heading from "@/components/ui/Heading";
-import SkillPill from "@/components/ui/SkillPill";
+import Image from "next/image";
+import Section from "@/components/layout/Section";
 import { skills } from "@/data/skills";
-import { widget_gap } from "@/data/style-config";
-import Reveal from "@/components/ui/Reveal";
 
-const ACCENTS = ["#22d3ee", "#a78bfa", "#34d399", "#fb7185", "#fbbf24"];
+// White artwork: these need a dark tile, the rest need a white one.
+const LIGHT_LOGOS = new Set(
+  ["fastapi", "pinecone", "cicd", "numpy", "pandas", "openai", "rag", "langchain", "aws"].map((name) => `/icons/${name}.svg`)
+);
 
 export default function SkillsSection() {
   return (
-    <section id="skills">
-      <Container className={`flex flex-col ${widget_gap}`}>
-        <Reveal className="text-center">
-          <div className="inline-flex items-center justify-center mb-4">
-            <span className="inline-block rounded-full bg-cyan-500/15 border border-cyan-300/30 text-cyan-300 text-xs font-semibold tracking-widest uppercase px-4 py-1.5">
-              Skills
-            </span>
+    <Section id="skills" title="Skills">
+      <dl className="space-y-6">
+        {skills.map((group) => (
+          <div key={group.category} className="grid gap-1 sm:grid-cols-[11rem_1fr] sm:gap-8">
+            <dt className="text-sm text-white/55 sm:pt-1">{group.category}</dt>
+            <dd>
+              <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm">
+                {group.items.map((skill) => (
+                  <li key={skill.name} className="flex min-h-7 items-center gap-2">
+                    {"icon" in skill && skill.icon && (
+                      <span className={`flex h-7 w-7 items-center justify-center rounded-md ${LIGHT_LOGOS.has(skill.icon) ? "bg-white/10" : "bg-white"}`}>
+                        <Image src={skill.icon} alt="" width={20} height={20} loading="eager" className="h-5 w-5 object-contain" />
+                      </span>
+                    )}
+                    {skill.name}
+                  </li>
+                ))}
+              </ul>
+            </dd>
           </div>
-          <Heading size="h4" className="text-white leading-tight">
-            What I{" "}
-            <span className="font-normal text-blue-500">work with</span>
-          </Heading>
-        </Reveal>
-
-        <Reveal>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {skills.map((group, idx) => {
-              const accent = ACCENTS[idx % ACCENTS.length];
-              return (
-                <div
-                  key={group.category}
-                  className="relative rounded-2xl border border-white/10 p-5 sm:p-6 overflow-hidden"
-                  style={{
-                    background: `radial-gradient(ellipse at top left, ${accent}0d 0%, transparent 65%), rgba(255,255,255,0.03)`,
-                  }}
-                >
-                  {/* Top accent line */}
-                  <div
-                    className="absolute top-0 left-6 right-6 h-px rounded-full"
-                    style={{
-                      background: `linear-gradient(to right, transparent, ${accent}80, transparent)`,
-                    }}
-                  />
-
-                  {/* Category heading */}
-                  <p
-                    className="text-xs font-semibold tracking-widest uppercase mb-4"
-                    style={{ color: accent }}
-                  >
-                    {group.category}
-                  </p>
-
-                  {/* Pills */}
-                  <div className="flex flex-wrap gap-2">
-                    {group.items.map((skill) => (
-                      <SkillPill key={skill.name} name={skill.name} icon={skill.icon} />
-                    ))}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </Reveal>
-      </Container>
-    </section>
+        ))}
+      </dl>
+    </Section>
   );
 }
