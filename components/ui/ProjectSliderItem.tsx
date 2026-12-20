@@ -18,15 +18,15 @@ export const ProjectCard = ({ image, title, desc, link, categories }: ProjectIte
         src={image}
         alt={title}
         fill
-        sizes="(max-width: 768px) 100vw, 50vw"
+        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
         className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
       />
     </div>
     <p className="mt-4 text-xs uppercase tracking-widest text-white/55">
       {categories.map((category) => category.replace(/^\S+ /, "")).join(" · ")}
     </p>
-    <h3 className="mt-1 text-xl font-semibold leading-snug">{title}</h3>
-    <p className="mt-2 flex-1 leading-relaxed text-white/60">{desc}</p>
+    <h3 className="mt-1 text-base font-semibold leading-snug">{title}</h3>
+    <p className="mt-2 flex-1 text-sm leading-relaxed text-white/60">{desc}</p>
     {link.length > 0 && (
       <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
         {link.map((lnk) => (

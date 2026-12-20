@@ -67,7 +67,7 @@ export default function ProjectsSection({ page = false }: { page?: boolean }) {
           ))}
         </div>
       )}
-      <div className="grid gap-x-8 gap-y-12 md:grid-cols-2">
+      <div className="grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
         {projects.map((project) => (
           <ProjectCard key={project.title} {...project} />
         ))}

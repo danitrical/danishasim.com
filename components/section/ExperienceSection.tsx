@@ -9,7 +9,6 @@ type Experience = {
   location: string;
   icon: string;
   flag: string;
-  highlight?: string;
 };
 
 const industrialExperiences: Experience[] = [
@@ -39,8 +38,6 @@ const industrialExperiences: Experience[] = [
     location: "Michigan, USA",
     icon: "/company/umich.jpg",
     flag: "🇺🇸",
-    highlight:
-      "Built a RAG-based vulnerability intelligence portal: NVD data pipelines, ChromaDB embeddings, a FastAPI backend and a React frontend.",
   },
   {
     subtitle: "Makro Pro",
@@ -50,8 +47,6 @@ const industrialExperiences: Experience[] = [
     location: "Bangkok, Thailand",
     icon: "/company/makro.png",
     flag: "🇹🇭",
-    highlight:
-      "Replaced batch workflows with event-driven services on Kafka, NestJS and GraphQL, and cut product API response time by 50%.",
   },
   {
     subtitle: "Katal Technologies",
@@ -70,8 +65,6 @@ const industrialExperiences: Experience[] = [
     location: "MENA Region",
     icon: "/company/retailo.png",
     flag: "🇦🇪",
-    highlight:
-      "Built an in-house warehouse system that replaced Odoo and saved about $40K a month, and owned the RetailoGo agent app.",
   },
   {
     subtitle: "Hungry Epos",
@@ -81,19 +74,15 @@ const industrialExperiences: Experience[] = [
     location: "Lahore, Pakistan",
     icon: "/company/hungry-epos.jpg",
     flag: "🇵🇰",
-    highlight:
-      "Built merchant onboarding and API-driven e-commerce interfaces in Angular and NgRx.",
   },
   {
     subtitle: "Rex Technologies",
     subtitleLink: "https://rextech.pk/",
-    title: "Software Engineer",
+    title: "Forward Deployed Engineer",
     period: "Oct 2018 – Jul 2021",
     location: "Lahore, Pakistan",
     icon: "/company/rex.jpg",
     flag: "🇵🇰",
-    highlight:
-      "Led WordPress and Angular website projects and ran inventory data operations for point-of-sale and e-commerce systems.",
   },
 ];
 
@@ -106,19 +95,15 @@ const academicExperiences: Experience[] = [
     location: "Lahore, Pakistan",
     icon: "/university/uop.png",
     flag: "🇵🇰",
-    highlight:
-      "Designed and taught a 26-week, live-coding course in Python and full-stack web development.",
   },
   {
     subtitle: "Corvit Systems",
     subtitleLink: "https://corvit.com",
-    title: "Instructor – SDE",
+    title: "Instructor – SWE",
     period: "Jun 2023 – Dec 2023",
     location: "Lahore, Pakistan",
     icon: "/company/corvit.webp",
     flag: "🇵🇰",
-    highlight:
-      "Designed and taught a 26-week, live-coding course in JavaScript, React and Node.js.",
   },
 ];
 
@@ -138,7 +123,6 @@ function Row({ exp }: { exp: Experience }) {
             {" · "}
             {exp.location}
           </p>
-          {exp.highlight && <p className="mt-3 max-w-2xl leading-relaxed text-white/70">{exp.highlight}</p>}
         </div>
       </div>
     </li>
