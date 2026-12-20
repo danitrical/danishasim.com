@@ -5,6 +5,8 @@ export const skills = [
       { name: "JavaScript", icon: "/icons/javascript.svg" },
       { name: "TypeScript", icon: "/icons/typescript.svg" },
       { name: "Python", icon: "/icons/python.svg" },
+      { name: "Java", icon: "/icons/java.svg" },
+      { name: "SQL" },
     ],
   },
   {
@@ -28,6 +30,20 @@ export const skills = [
       { name: "Django", icon: "/icons/django.png" },
       { name: "FastAPI", icon: "/icons/fastapi.svg" },
       { name: "Kafka", icon: "/icons/kafka.svg" },
+      { name: "GraphQL", icon: "/icons/graphql.svg" },
+      { name: "REST" },
+    ],
+  },
+  {
+    category: "Distributed Systems",
+    items: [
+      { name: "Event-driven pipelines" },
+      { name: "Message queues" },
+      { name: "Multi-tenancy (RLS)" },
+      { name: "Batching" },
+      { name: "Caching" },
+      { name: "Retries" },
+      { name: "Rate limiting" },
     ],
   },
   {
@@ -39,6 +55,8 @@ export const skills = [
       { name: "MongoDB", icon: "/icons/mongodb.svg" },
       { name: "ChromaDB", icon: "/icons/chroma.webp" },
       { name: "PineconeDB", icon: "/icons/pinecone.svg" },
+      { name: "Redis", icon: "/icons/redis.svg" },
+      { name: "DynamoDB", icon: "/icons/dynamodb.svg" },
     ],
   },
   {
@@ -49,6 +67,15 @@ export const skills = [
       { name: "Docker", icon: "/icons/docker.svg" },
       { name: "Kubernetes", icon: "/icons/kubernetes.svg" },
       { name: "Terraform", icon: "/icons/terraform.svg" },
+      { name: "GitHub Actions", icon: "/icons/github.svg" },
+    ],
+  },
+  {
+    category: "Testing",
+    items: [
+      { name: "Unit" },
+      { name: "Integration" },
+      { name: "End-to-end" },
     ],
   },
   {
@@ -109,6 +136,11 @@ export const skills = [
     category: "Agentic AI",
     items: [
       { name: "n8n", icon: "/icons/n8n.svg" },
+      { name: "LangGraph", icon: "/icons/langgraph.svg" },
+      { name: "Claude", icon: "/icons/claude.svg" },
+      { name: "Vapi", icon: "/icons/vapi.svg" },
+      { name: "ElevenLabs", icon: "/icons/elevenlabs.svg" },
+      { name: "MCP", icon: "/icons/mcp.svg" },
     ],
   },
   {
@@ -117,6 +149,7 @@ export const skills = [
       { name: "Notion", icon: "/icons/notion.svg" },
       { name: "Slack", icon: "/icons/slack.svg" },
       { name: "OpenAI", icon: "/icons/openai.svg" },  
+      { name: "Gmail", icon: "/icons/gmail.svg" },
     ],
   },
 ];

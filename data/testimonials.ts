@@ -4,7 +4,7 @@ export enum TestimonialType {
 }
 
 export const LOWEST_TESTIMONIAL_PRIORITY = Number.POSITIVE_INFINITY;
-export const HOME_TESTIMONIAL_LIMIT = 6;
+export const HOME_TESTIMONIAL_LIMIT = 4;
 
 export type Testimonial = {
   type: TestimonialType;
