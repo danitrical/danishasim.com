@@ -36,7 +36,7 @@ export default function HeroIntro() {
         </div>
 
         <h1 className="mt-10 max-w-4xl text-4xl font-semibold leading-[1.1] tracking-tight sm:text-6xl">
-          I build backend and cloud systems that hold up in production.
+          I build full-stack AI products, from agents to the cloud that runs them.
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/60">
           This is my portfolio: where I&apos;ve worked, what I&apos;ve shipped and how to
